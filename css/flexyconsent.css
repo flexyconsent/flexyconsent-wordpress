@@ -1,0 +1,831 @@
+a {
+    cursor: pointer;
+}
+
+body #adminmenu .toplevel_page_flexyconsent-startPage li:not(.wp-first-item, .contact) a {
+    display: none;
+}
+
+#wpwrap,
+.flexyconsent {
+    background-color: #f7f6f7 !important;
+}
+
+.flexyconsent #flexyconsent-result,
+.flexyconsent #flexyconsent-result-top {
+    display: table;
+    margin: 15px auto;
+}
+
+.flexyconsent .flexyconsent-form {
+    max-width: 100%;
+    width: 750px;
+}
+
+.flexyconsent .flexyconsent-form input:not([type=submit], [type=checkbox]) {
+    width: 100%;
+}
+
+.flexyconsent .flexyconsent-form input+label {
+    display: table;
+    margin-top: 0.5rem;
+}
+
+.flexyconsent .container.flexyconsent-container {
+    max-width: 750px;
+}
+
+.flexyconsent .flexyconsent-container p {
+    font-size: 16px;
+    /* line-height:18px; */
+}
+
+.flexyconsent .button.button-back,
+.flexyconsent .button.button-back:hover {
+    background: #f44336;
+    color: #fff;
+    border: none;
+}
+
+#projectSettingsPage #select_language {
+    max-width: 18rem !important;
+    font-size: 1rem !important;
+    display: inline-block;
+    margin-left: 1rem;
+}
+
+/* The selects of the General tab ("Buttons on the Preferences screen", "Consent popup design", "Re-hide embeds and trackers
+   when a visitor withdraws consent"): as wide as their longest option, not the whole tab (.wp-core-ui select unsets
+   every select's max-width). */
+#projectSettingsPage #cmp_button_placement,
+#projectSettingsPage #cmp_popup_ui_version,
+#projectSettingsPage #cmp_regate_on_withdrawal_mode {
+    max-width: 28rem !important;
+}
+
+#gcm_wait_for_update {
+    width: 100px;
+    text-align: end;
+}
+
+/* "Vendors used on this website" (IAB TCF section, as the panel's #vendor_selection_section): a narrow search box and
+   two scrolling lists of 700 to 1,100 rows each, of which the search and "Show selected only" only hide rows. */
+#projectSettingsPage .fc-vendor-selection-search {
+    max-width: 18rem;
+}
+
+#projectSettingsPage .fc-vendor-selection-list {
+    max-height: 22rem;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: .5rem;
+    padding: .5rem .75rem;
+}
+
+#projectSettingsPage .fc-vendor-selection-list:empty {
+    display: none;
+}
+
+#projectSettingsPage .fc-vendor-selection-list[hidden],
+#projectSettingsPage .fc-vendor-selection-row[hidden] {
+    display: none !important;
+}
+
+
+.wp-core-ui.flexyconsent .button-primary,
+.wp-core-ui.flexyconsent .button.button-back {
+    padding: 12px 20px;
+}
+
+.flexyconsent textarea {
+    width: 100%;
+    min-height: 200px;
+    font-size: 1rem;
+}
+
+.flexyconsent .bg-flexyconsent {
+    background-color: #34ca78 !important;
+}
+
+.flexyconsent .bg-gray {
+    background-color: #e0e0e0 !important;
+}
+
+.flexyconsent .flexyconsent-info-box {
+    display: none;
+}
+
+#startPage .submit {
+    text-align: right;
+}
+
+#flexyconsent-result p a {
+    color: inherit;
+}
+
+.form-check {
+    padding-left: 0 !important;
+}
+
+.form-check-input {
+    margin: 4px 10px 0 0 !important;
+    background-color: #fff !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+}
+
+/*
+ * Checked checkboxes. WordPress admin's `input[type="checkbox"]:checked` rules
+ * (higher specificity than Bootstrap's `.form-check-input:checked`) strip the
+ * checkmark background-image and draw a white checkmark via ::before -- which,
+ * on the white background the base rule above forces, is invisible. Restore a
+ * blue box with Bootstrap's white checkmark and suppress WP's ::before.
+ * Scoped to [type=checkbox] so the radio styling below is untouched.
+ */
+.form-check-input[type=checkbox]:checked {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e") !important;
+}
+
+.form-check-input[type=checkbox]:checked::before {
+    content: none !important;
+}
+
+/*
+ * The Documents page's document type radios: the same WordPress admin rules strip Bootstrap's dot from a checked radio
+ * (only a blue ring was left). A blue disc with Bootstrap's white dot, WordPress's ::before suppressed. Scoped to the
+ * page: the image-card radios below show their choice by the card.
+ */
+#documentsPage .form-check-input[type=radio]:checked {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e") !important;
+}
+
+#documentsPage .form-check-input[type=radio]:checked::before {
+    content: none !important;
+}
+
+.form-check-input:checked[type=radio]+label img {
+    border: 2px solid #63c680 !important;
+}
+
+.form-check-input[type=radio]+label img {
+    max-height: 250px;
+    width: auto;
+    display: table;
+    margin: 0 auto;
+}
+
+.form-check-input[type=radio]+label p {
+    font-weight: 400;
+}
+
+.form-check-input:checked[type=radio]+label p {
+    color: #63c680;
+    font-weight: 600;
+}
+
+#flexyconsent-subscription-info .date-info {
+    display: none;
+}
+
+#flexyconsent-subscription-info .price-label.external.d-block {
+    display: none !important;
+}
+
+
+/* UserSettingsPage */
+#flexyconsent_user_settings_page .card {
+    margin-top: 0;
+}
+
+/* PaymentPage */
+.payment-card {
+    max-width: 800px !important;
+}
+
+.payment-price {
+    font-size: 36px;
+}
+
+.currency {
+    font-size: 24px;
+    /* vertical-align: text-bottom; */
+}
+
+button.payment {
+    width: 100%;
+    height: 50px;
+    border-radius: 32px;
+}
+
+button.paypal {
+    padding: 10px;
+    background: #F8C557;
+}
+
+button.paypal:hover {
+    background: #ECBB53;
+}
+
+button.credit-card {
+    background: #2C2E2F;
+    color: #fff;
+}
+
+button.credit-card:hover {
+    background: #353738;
+    color: #fff;
+}
+
+button.free {
+    background: #fff;
+    border: 1px solid #000;
+    color: #000;
+}
+
+button.free:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Dashboard */
+#date_range_picker {
+    background: #fff;
+    cursor: pointer;
+    padding: 5px 15px;
+    border: 1px solid #ccc;
+    /*width: fit-content;*/
+    width: 380px;
+}
+
+.dashboard-card {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+    min-width: auto;
+    max-width: 100%;
+    margin-top: 0;
+    height: 100%;
+}
+
+.stat-box {
+    background: #fff;
+    padding: 15px;
+}
+
+.border-color1 {
+    border: 2px solid rgb(195, 31, 31) !important;
+}
+
+.border-color2 {
+    border: 2px solid rgb(172, 217, 110) !important;
+}
+
+.border-color3 {
+    border: 2px solid rgb(110, 217, 213) !important;
+}
+
+.border-color4 {
+    border: 2px solid rgb(135, 110, 217) !important;
+}
+
+.border-color5 {
+    border: 2px solid rgb(219, 128, 49) !important;
+}
+
+.border-color6 {
+    border: 2px solid rgb(110, 171, 217) !important;
+}
+
+.stat-box .title {
+    font-weight: 600;
+    text-align: center;
+}
+
+.stat-box .value {
+    font-size: 42px;
+    word-break: break-all;
+    text-align: center;
+}
+
+/* SubscriptionPage */
+.subscription-page-container {
+    max-width: 1000px !important;
+}
+
+
+.toggle-btn-group {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.btn-group .btn {
+    border-radius: 0;
+    border: 1px solid #ddd;
+    width: 120px;
+}
+
+.btn-group .btn:focus {
+    box-shadow: none !important;
+}
+
+.btn-group .btn:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.btn-group .btn:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* .btn-group .btn.active {
+    background-color: #000;
+    color: #fff;			
+} */
+
+.card-col {
+    max-width: 300px !important;
+}
+
+.subscription-card {
+    max-width: 800px;
+    /* margin: 2rem auto; */
+    margin: 0 auto;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.subscription-info p {
+    font-size: 1.0rem;
+    color: #6c757d;
+}
+
+.subscription-info p:last-child {
+    margin-bottom: 0;
+}
+
+.subscription-info span {
+    font-weight: 500;
+    color: #343a40;
+}
+
+.custom-price {
+    font-size: 40px;
+    text-align: center;
+}
+
+.old-price {
+    text-decoration: line-through;
+    font-size: 16px;
+    color: #6c757d;
+    font-weight: 200;
+    line-height: 16px;
+    display: flex;
+    align-items: flex-end;
+    margin-right: 5px;
+}
+
+.discount-container {
+    align-items: center;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    transform: rotate(-6deg);
+}
+
+.discount-text {
+    align-items: center;
+    background-color: #FF8300;
+    border-radius: 0 5px 5px 0;
+    display: flex;
+    height: 35px;
+    margin-left: -2px;
+    padding: 10px 20px 10px 8px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.nav .active {
+	background-color: #fafafb !important;
+	border-bottom-color: #fafafb !important;
+}
+
+.tab-content {
+	background-color: #fafafb;
+}
+
+.card-col {
+	max-width: 300px !important;
+}
+
+.plan-card {
+	padding: 0;
+	margin-top: 0;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	height: 100%;
+	word-wrap: break-word;
+	background-color: #fefeff;
+	background-clip: border-box;
+	border: 1px solid rgba(0, 0, 0, .125);
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.plan-card .header {
+	padding: .75rem 1rem;
+	margin-bottom: 0;
+}
+
+.plan-card .header-text {
+	font-size: 1.75rem;
+	font-weight: 600;
+	color: #343a40;
+	text-align: center;
+	margin-bottom: 1rem;
+}
+
+.plan-card-body {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	padding: 1.5rem 1rem;
+	/*font-family: Nunito, serif;*/
+}
+
+.price-container {
+	height: 120px !important;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.paid {
+	font-size: 54px;
+	font-weight: 200;
+}
+
+.currency {
+	font-size: 32px;
+	vertical-align: text-bottom;
+}
+
+.cent {
+	font-size: 28px;
+	vertical-align: text-top;
+}
+
+.free {
+	font-size: 54px;
+}
+
+.btn-subscribe {
+	height: 3rem;
+	width: 100%;
+	margin-top: auto;
+}
+
+.fa-chevron-right {
+    transition: transform 0.3s ease;
+}
+
+.danger-cancel-link {
+	color: rgb(108, 117, 125);
+	text-decoration: none;
+	text-underline-offset: 0.375em;
+	font-size: 0.9em;
+	transition: color 0.15s ease-in-out;
+}
+
+.danger-cancel-link:hover {
+	color: rgb(194, 47, 61);
+}
+
+
+
+.form-table {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.form-table th {
+    padding: 8px 0;
+    vertical-align: middle;
+}
+
+.form-table td {
+    padding: 8px 0;
+}
+
+.button[type="submit"],
+.button-back {
+    width: 150px;
+    text-align: center;
+    font-size: 14px !important;
+}
+
+
+.code-text {
+    width: 100%;
+    padding: .375rem .75rem;
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    font-size: .825em;
+    font-family: monospace;
+    unicode-bidi: isolate;
+}
+
+.fa-angle-right {
+    transition: transform 0.3s ease;
+}
+
+.nav-item {
+    margin-bottom: 0 !important;
+}
+
+#plans_container {
+    margin-left: -1rem;
+    margin-right: -1rem;
+    margin-top: 10px;
+}
+
+.w-lg {
+	width: 140px !important;
+}
+
+.w-md {
+	width: 120px !important;
+}
+
+.w-sm {
+	width: 100px !important;
+}
+
+.btn-cancel {
+	background-color: transparent;
+	border-color: transparent;
+	color: #646464;
+}
+
+.btn-cancel:hover {
+	border-color: #646464 !important;
+	color: #646464;
+}
+
+
+.card {
+    max-width: unset !important;
+    padding: unset !important;
+}
+
+.wp-core-ui select {
+    max-width: unset !important;
+    padding: 4px 24px 4px 8px;
+    /* padding: .375rem 2.25rem .375rem .75rem; */
+}
+
+
+.cookie-manager-table {
+    font-size: 0.9rem;
+}
+
+.cookie-manager-table td {
+    vertical-align: middle;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.table-responsive {
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+}
+
+.cookie-icon {
+    color: #6c757d;
+}
+
+.essential-badge {
+    background-color: #dc3545;
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+}
+
+.custom-badge {
+    background-color: #0d6efd;
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+}
+
+#scanStatusContent .badge {
+    white-space: wrap !important;
+    text-align: start !important;
+}
+
+
+
+
+
+.modal-body * {
+    font-size: 1rem !important;;
+}
+
+
+@media only screen and (max-width: 768px) {
+    .flexyconsent .d-flex.justify-content-center.flex-wrap .button {
+        width: 40%;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    #select_language {
+        margin-left: 0;
+    }
+}
+/* Settings page tabs (mirrors the backend template_settings panels). */
+.flexyconsent-tabs {
+    border-bottom: 2px solid #dee2e6;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+}
+
+.flexyconsent-tabs .nav-link {
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    color: #6c757d;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    background: transparent;
+}
+
+.flexyconsent-tabs .nav-link:hover {
+    color: #0d6efd;
+    border-bottom-color: rgba(13, 110, 253, 0.4);
+}
+
+.flexyconsent-tabs .nav-link.active {
+    color: #0d6efd;
+    background: transparent;
+    border-bottom-color: #0d6efd;
+}
+
+/* ============================================================
+ * Consent & Privacy tab — Magento-parity design
+ * Two-column layout, accordions, region cards/toggles,
+ * US sub-tabs, Configure modal, and the coverage map.
+ * ============================================================ */
+
+/* Two-column layout: settings on the left, coverage map on the right. */
+.fc-cp-layout { display: flex; gap: 20px; align-items: flex-start; }
+.fc-cp-left { flex: 0 0 58%; max-width: 58%; min-width: 0; }
+.fc-cp-right { flex: 1 1 42%; min-width: 0; position: sticky; top: 46px; }
+@media (max-width: 992px) {
+    .fc-cp-layout { flex-direction: column; }
+    .fc-cp-left, .fc-cp-right { flex: 1 1 100%; max-width: 100%; width: 100%; position: static; }
+}
+
+/* Accordions */
+.fc-accordion-wrap { border: 1px solid #e1e3e5; border-radius: 8px; overflow: hidden; background: #fff; }
+.fc-accordion-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 18px; cursor: pointer; user-select: none;
+}
+.fc-accordion-header:hover { background: #f9f9f9; }
+.fc-accordion-header strong { font-size: 15px; }
+.fc-chevron { display: inline-block; font-size: 20px; line-height: 1; color: #888; transition: transform .25s; }
+.fc-accordion-header.fc-open .fc-chevron { transform: rotate(90deg); }
+.fc-accordion-body { border-top: 1px solid #e1e3e5; padding: 18px; }
+
+/* Region cards (IAB TCF) */
+.fc-region-cards-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px; margin: 8px 0;
+}
+.fc-region-card {
+    padding: 12px 14px; border: 2px solid #e1e3e5; border-radius: 10px;
+    background: #fff; cursor: pointer; transition: border-color .2s, background .2s, box-shadow .2s;
+}
+.fc-region-card:hover { border-color: #0d6efd; box-shadow: 0 4px 8px rgba(13, 110, 253, .15); }
+.fc-region-card:has(input:checked) { border-color: #3b82f6; background: #eff6ff; }
+.fc-region-card-inner { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.fc-region-card-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.fc-region-card-flag { font-size: 22px; line-height: 1; }
+.fc-region-card-name { font-weight: 600; font-size: 14px; margin: 0; cursor: pointer; overflow-wrap: break-word; }
+.fc-region-card-law { font-size: 12px; color: #6c757d; }
+.fc-region-card .flexyconsent-region { width: 18px; height: 18px; flex-shrink: 0; }
+
+/* Region toggle pills (Browser Storage) */
+.fc-region-toggle-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px; margin: 8px 0 4px;
+}
+.fc-region-toggle {
+    display: flex; align-items: center; gap: 8px; margin: 0;
+    padding: 9px 12px; border: 1px solid #e1e3e5; border-radius: 8px;
+    background: #fff; cursor: pointer; font-size: 13px; user-select: none;
+    transition: border-color .2s, background .2s;
+}
+.fc-region-toggle:hover { border-color: #0d6efd; background: #f5f9ff; }
+.fc-region-toggle:has(input:checked) { border-color: #3b82f6; background: #eff6ff; }
+.fc-region-toggle .flexyconsent-region { margin: 0; }
+.fc-region-toggle-flag { font-size: 18px; line-height: 1; }
+.fc-region-toggle-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* US Section Preferences: compact, initially closed disclosure chips. */
+#fc_acc_us_prefs .fc-us-heading { padding: 14px 18px; border-bottom: 1px solid #e3e3e3; }
+#fc_body_us_prefs .fc-us-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+#fc_body_us_prefs .fc-us-tab {
+    padding: 6px 12px; border: 1px solid #d1d5db; border-radius: 999px; background: #fff; cursor: pointer;
+    font: inherit; font-size: 13px; font-weight: 600; color: #374151; line-height: 1.5;
+}
+#fc_body_us_prefs .fc-us-tab:hover { border-color: #0d6efd; background: #f5f9ff; }
+#fc_body_us_prefs .fc-us-tab[aria-expanded="true"] { color: #0d6efd; border-color: #0d6efd; background: #eef5ff; }
+#fc_body_us_prefs .fc-us-tab:focus-visible { outline: 2px solid #0d6efd; outline-offset: 2px; }
+#fc_body_us_prefs .fc-us-pane[hidden] { display: none !important; }
+
+/* Configure button + modal */
+.fc-modal-overlay {
+    display: none; position: fixed; inset: 0; z-index: 100000;
+    background: rgba(0, 0, 0, .5); overflow-y: auto;
+    align-items: flex-start; justify-content: center; padding: 48px 20px;
+}
+.fc-modal-overlay.fc-open { display: flex; }
+.fc-modal { background: #fff; border-radius: 8px; width: 100%; max-width: 640px; box-shadow: 0 10px 40px rgba(0, 0, 0, .3); }
+.fc-modal-header { display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; border-bottom: 1px solid #e1e3e5; }
+.fc-modal-header h4 { margin: 0; font-size: 18px; }
+.fc-modal-close { background: none; border: none; font-size: 26px; line-height: 1; cursor: pointer; color: #666; }
+.fc-modal-close:hover { color: #111; }
+.fc-modal-body { padding: 20px 22px; max-height: 65vh; overflow-y: auto; }
+.fc-modal-footer { display: flex; justify-content: flex-end; gap: 10px; padding: 14px 22px; border-top: 1px solid #e1e3e5; }
+.fc-config-card { border: 1px solid #e1e3e5; border-radius: 8px; padding: 16px; margin-bottom: 12px; }
+.fc-config-card-inner { display: flex; align-items: flex-start; gap: 12px; }
+.fc-config-card-inner input[type="checkbox"] { width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; }
+.fc-config-card strong { display: block; font-size: 15px; margin-bottom: 6px; }
+.fc-config-card p { margin: 0; font-size: 13px; color: #555; line-height: 1.6; }
+
+/* Toasts (js/flexyconsent.js fcToast): top right, below the admin bar, above the page but under the dialogs; the
+   WordPress notice colours. */
+.fc-toasts {
+    position: fixed; top: 46px; right: 16px; z-index: 99998;
+    display: flex; flex-direction: column; gap: 8px;
+    width: 400px; max-width: calc(100vw - 32px); pointer-events: none;
+}
+.fc-toast {
+    display: flex; align-items: flex-start; gap: 10px; pointer-events: auto;
+    padding: 10px 12px; background: #fff; color: #1d2327; font-size: 13px; line-height: 1.5;
+    border: 1px solid #c3c4c7; border-left: 4px solid #72aee6; border-radius: 4px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .15);
+}
+.fc-toast-icon { margin-top: 3px; color: #72aee6; }
+.fc-toast-warning { border-left-color: #dba617; }
+.fc-toast-warning .fc-toast-icon { color: #dba617; }
+.fc-toast-error { border-left-color: #d63638; }
+.fc-toast-error .fc-toast-icon { color: #d63638; }
+.fc-toast-success { border-left-color: #00a32a; }
+.fc-toast-success .fc-toast-icon { color: #00a32a; }
+.fc-toast-body { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+/* Its action ("Show"): a link-styled button beside the ×, in the admin's link colours. */
+.fc-toast-action {
+    flex: 0 0 auto; margin: 0; padding: 0 2px; border: none; background: none;
+    font-size: 13px; line-height: 1.5; font-weight: 600; color: #2271b1; text-decoration: underline; cursor: pointer;
+}
+.fc-toast-action:hover { color: #135e96; }
+.fc-toast-action:focus-visible { outline: 2px solid #2271b1; outline-offset: 1px; }
+.fc-toast-close {
+    flex: 0 0 auto; margin: -2px -4px 0 0; padding: 0 4px; border: none; background: none;
+    font-size: 20px; line-height: 1; color: #50575e; cursor: pointer;
+}
+.fc-toast-close:hover { color: #1d2327; }
+.fc-toast-close:focus-visible { outline: 2px solid #2271b1; outline-offset: 1px; }
+@media screen and (max-width: 782px) {
+    .fc-toasts { top: 58px; right: 10px; max-width: calc(100vw - 20px); }
+}
+
+/* Coverage map */
+.fc-coverage-panel { border: 1px solid #e1e3e5; border-radius: 8px; background: #fff; padding: 16px 18px; }
+.fc-coverage-map-wrap {
+    position: relative; width: 100%; height: 300px;
+    background: #a8c5e6; border: 1px solid #e1e3e5; border-radius: 8px; overflow: hidden;
+}
+.fc-coverage-map-wrap iframe { width: 100%; height: 100%; border: none; display: block; }

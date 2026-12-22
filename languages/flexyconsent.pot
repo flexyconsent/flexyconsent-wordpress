@@ -1,0 +1,4181 @@
+# Copyright (C) FlexyConsent
+# This file is distributed under the same licence as the FlexyConsent plugin.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: FlexyConsent 1.6.8\n"
+"Report-Msgid-Bugs-To: https://flexyconsent.com/#contact\n"
+"POT-Creation-Date: 2026-12-21 07:47+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: flexyconsent\n"
+
+#: inc.php:380
+msgid ""
+"\"Wait for update\" should be a whole number of milliseconds from 0 to "
+"10000 (Google suggests 500)."
+msgstr ""
+
+#: inc.php:265
+msgid "(server-set)"
+msgstr ""
+
+#: inc.php:174
+msgid ""
+"100,000 Pageviews/Month<br>Geo-Targeting<br>58 Languages "
+"Supported<br>E-mail &amp; Chat Support<br>TCF 2.4 Support<br>Cookie "
+"Scanner<br>Auto Blocker<br>Google Consent Mode V2<br>API support"
+msgstr ""
+
+#: inc.php:173
+msgid ""
+"5,000 Pageviews/Month<br>Geo-Targeting<br>58 Languages Supported<br>E-mail "
+"Support<br>TCF 2.4 Support<br>Cookie Scanner<br>Auto Blocker<br>Google "
+"Consent Mode V2<br>API support<br>“Powered by FlexyConsent” link on the "
+"banner"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1300
+msgid "64 characters, letters and digits"
+msgstr ""
+
+#: inc.php:576
+msgid "<strong>Please fix the following errors:</strong><ul>"
+msgstr ""
+
+#: inc.php:438
+msgid "[count] cookie(s) ready to import. [skipped] entr(y/ies) skipped."
+msgstr ""
+
+#: inc.php:313
+msgid "[count] log entr(y/ies)"
+msgstr ""
+
+#: inc.php:172
+msgid "[Number]% off"
+msgstr ""
+
+#: inc.php:391
+msgid ""
+"[regions]: IAB TCF runs there, but tracker categories (cookie consent) are "
+"off, so your site's own trackers that are not IAB TCF vendors (analytics, "
+"pixels, embeds) are not held and run before the visitor decides. Turn "
+"tracker categories on there."
+msgstr ""
+
+#: inc.php:379
+msgid ""
+"[regions]: the law requires consent there, but neither tracker categories "
+"nor IAB TCF ask the visitor, so Google never gets an answer."
+msgstr ""
+
+#: inc.php:395
+msgid "[selectedCount] of [totalCount] selected"
+msgstr ""
+
+#: inc.php:303
+msgid "A (your text)"
+msgstr ""
+
+#: pages/documentsPage.php:21
+msgid "A contract that regulates the handling of personal data."
+msgstr ""
+
+#: pages/documentsPage.php:22
+msgid "A document that explains how cookies are used on your website."
+msgstr ""
+
+#: pages/documentsPage.php:19
+msgid ""
+"A document that explains how you collect, use, and manage users' personal "
+"data."
+msgstr ""
+
+#: pages/documentsPage.php:20
+msgid ""
+"A document that outlines the rules and guidelines for using your website or "
+"service."
+msgstr ""
+
+#: inc.php:483
+msgid "A partial scan cannot be compared reliably. Choose two complete scans."
+msgstr ""
+
+#: pages/projectSettingsPage.php:877
+msgid ""
+"A/B tests are paused while visitor statistics are off: every visitor sees "
+"the default wording."
+msgstr ""
+
+#: pages/cookieManagerPage.php:18
+msgid "About this page"
+msgstr ""
+
+#: inc.php:297
+msgid "Accept rate"
+msgstr ""
+
+#: inc.php:349
+msgid "Accept rate over time"
+msgstr ""
+
+#: inc.php:144 inc.php:352
+msgid "Accepted"
+msgstr ""
+
+#: inc.php:423
+msgid "Accepts"
+msgstr ""
+
+#: inc.php:120 pages/userSettingsPage.php:44
+msgid "Account Type"
+msgstr ""
+
+#: inc.php:444 pages/projectSettingsPage.php:184
+msgid "Actions"
+msgstr ""
+
+#: inc.php:359
+msgid ""
+"Ad and measurement services found on your website, and whether they can "
+"receive your visitors' consent choices."
+msgstr ""
+
+#: inc.php:357
+msgid "Ad partners on your site"
+msgstr ""
+
+#: pages/projectSettingsPage.php:316
+msgid ""
+"Ad personalization signals allow Google to use collected data to "
+"personalize ads. Disable this to stop personalized ads."
+msgstr ""
+
+#: inc.php:673
+msgid ""
+"Add a link to your cookie declaration page from your privacy policy, cookie "
+"policy, or website footer:"
+msgstr ""
+
+#: inc.php:187
+msgid "Add Cookie"
+msgstr ""
+
+#: inc.php:55
+msgid "Add form"
+msgstr ""
+
+#: inc.php:62
+msgid "Add purpose"
+msgstr ""
+
+#: pages/projectSettingsPage.php:196
+msgid "Add website"
+msgstr ""
+
+#: pages/projectSettingsPage.php:803
+msgid "Additional Settings"
+msgstr ""
+
+#: inc.php:123 pages/documentsPage.php:32 pages/userSettingsPage.php:45
+msgid "Address"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:65 pages/updateUserSettingsPage.php:67
+msgid "Address Line 1"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:71 pages/updateUserSettingsPage.php:73
+msgid "Address Line 2"
+msgstr ""
+
+#: pages/projectSettingsPage.php:825
+msgid ""
+"Adds a small button to your site where visitors can adjust text size, "
+"contrast, motion and font. Their choice is saved on their own device. These "
+"are reading-comfort controls and do not make a site WCAG or ADA compliant."
+msgstr ""
+
+#: pages/projectSettingsPage.php:302
+msgid ""
+"Ads Data Redaction redacts sensitive information related to ads, enhancing "
+"user privacy."
+msgstr ""
+
+#: inc.php:210
+msgid "Africa, Middle East & Türkiye"
+msgstr ""
+
+#: inc.php:501
+msgid "After"
+msgstr ""
+
+#: inc.php:334
+msgid "All Accepted"
+msgstr ""
+
+#: inc.php:74
+msgid "All forms"
+msgstr ""
+
+#: pages/projectSettingsPage.php:504
+msgid "All IAB vendors and Google ad technology providers (default)"
+msgstr ""
+
+#: inc.php:335
+msgid "All Rejected"
+msgstr ""
+
+#: inc.php:189
+msgid "All Types"
+msgstr ""
+
+#: pages/deleteAccountPage.php:27
+msgid "All user and website information will be lost and cannot be recovered."
+msgstr ""
+
+#: pages/projectSettingsPage.php:314
+msgid "Allow Ad Personalization Signals"
+msgstr ""
+
+#: pages/projectSettingsPage.php:307
+msgid "Allow Google Signals"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1055
+msgid "Allow page interaction"
+msgstr ""
+
+#: pages/projectSettingsPage.php:971
+msgid "Also you can add code similar to the one below to your page (Optional)"
+msgstr ""
+
+#: inc.php:626
+msgid "Always this language:"
+msgstr ""
+
+#: inc.php:208
+msgid "Americas"
+msgstr ""
+
+#: inc.php:192 inc.php:476
+msgid "Analytics"
+msgstr ""
+
+#: inc.php:520
+msgid "Analytics and performance tracking"
+msgstr ""
+
+#: inc.php:155
+msgid "Annual"
+msgstr ""
+
+#: inc.php:207
+msgid "APPI / PIPA / PDPA / DPDP / Privacy Act"
+msgstr ""
+
+#: inc.php:332
+msgid "Applied"
+msgstr ""
+
+#: inc.php:628
+msgid ""
+"Applies to the cookie list of every website in your account. The list "
+"updates within a few minutes."
+msgstr ""
+
+#: pages/projectSettingsPage.php:567
+msgid ""
+"Applies to Türkiye, Brazil, India, Japan, South Africa, South Korea, "
+"Australia, Thailand and every other country without a consent framework. "
+"Where IAB TCF is on for a country, the visitor's TCF choices decide there."
+msgstr ""
+
+#: inc.php:249 pages/projectSettingsPage.php:715
+msgid "Apply"
+msgstr ""
+
+#: pages/projectSettingsPage.php:598
+msgid "Apply US National settings to all states"
+msgstr ""
+
+#: pages/subscriptionPage.php:28
+msgid "Are you sure you want to cancel your subscription?"
+msgstr ""
+
+#: inc.php:580
+msgid "Are you sure you want to delete this cookie?"
+msgstr ""
+
+#: inc.php:206
+msgid "Asia-Pacific"
+msgstr ""
+
+#: inc.php:606
+msgid "Associated Script"
+msgstr ""
+
+#: pages/projectSettingsPage.php:766
+msgid "At the bottom"
+msgstr ""
+
+#: pages/projectSettingsPage.php:48
+msgid "Australia"
+msgstr ""
+
+#: pages/projectSettingsPage.php:48
+msgid "Australia (Privacy Act)"
+msgstr ""
+
+#: inc.php:24
+msgid "Authentication failed!"
+msgstr ""
+
+#: inc.php:203
+msgid "Auto (use browser default)"
+msgstr ""
+
+#: inc.php:635
+msgid "Auto-updates when you modify cookies"
+msgstr ""
+
+#: inc.php:685
+msgid "Auto-updates with changes"
+msgstr ""
+
+#: pages/projectSettingsPage.php:816
+msgid "Automatic (EU / UK / Switzerland) — recommended"
+msgstr ""
+
+#: inc.php:327
+msgid "Automatic (Global Privacy Control)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:765
+msgid "Automatic (recommended)"
+msgstr ""
+
+#: inc.php:513
+msgid "Automatic Cookie Detection"
+msgstr ""
+
+#: pages/projectSettingsPage.php:769
+msgid ""
+"Automatic keeps them at the bottom and moves them under the categories only "
+"when the bottom of the screen is hidden (a short phone, the phone's own "
+"navigation bar)."
+msgstr ""
+
+#: inc.php:633
+msgid "Automatically organized cookie tables by category"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1021
+msgid "Autumn"
+msgstr ""
+
+#: inc.php:603
+msgid "Available languages"
+msgstr ""
+
+#: inc.php:572
+msgid ""
+"Avoid using your own website's URL as the Script URL, as it may disrupt "
+"your website's functionality."
+msgstr ""
+
+#: inc.php:304
+msgid "B"
+msgstr ""
+
+#: inc.php:323
+msgid "Banner"
+msgstr ""
+
+#: pages/projectSettingsPage.php:855 pages/projectSettingsPage.php:1208
+msgid "Banner content"
+msgstr ""
+
+#: pages/projectSettingsPage.php:866 pages/projectSettingsPage.php:883
+#: pages/projectSettingsPage.php:917
+msgid "Banner description"
+msgstr ""
+
+#: pages/projectSettingsPage.php:862 pages/projectSettingsPage.php:882
+#: pages/projectSettingsPage.php:913
+msgid "Banner heading"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1028
+msgid "Banner position"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1003
+msgid "Banner theme"
+msgstr ""
+
+#: inc.php:559
+msgid "Basic Information"
+msgstr ""
+
+#: inc.php:500
+msgid "Before"
+msgstr ""
+
+#: inc.php:325
+msgid "Blocked video or embed"
+msgstr ""
+
+#: inc.php:224
+msgid "Blocking modal, explicit consent required."
+msgstr ""
+
+#: inc.php:230
+msgid "Blocking modal."
+msgstr ""
+
+#: inc.php:226
+msgid "Blocking TCF modal plus GPP opt-outs."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1034
+msgid "Bottom"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1035
+msgid "Bottom left"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1036
+msgid "Bottom right"
+msgstr ""
+
+#: pages/projectSettingsPage.php:43
+msgid "Brazil"
+msgstr ""
+
+#: pages/projectSettingsPage.php:43
+msgid "Brazil (LGPD)"
+msgstr ""
+
+#: pages/cookieManagerPage.php:83
+msgid "Build the text"
+msgstr ""
+
+#: inc.php:267
+msgid "Building…"
+msgstr ""
+
+#: pages/cookieManagerPage.php:82
+msgid ""
+"Built from what the scanner actually found on this site. Copy it into your "
+"cookie policy page — a policy that never names a cookie is missing the part "
+"a reader needs."
+msgstr ""
+
+#: inc.php:121 pages/updateUserSettingsPage.php:53
+msgid "Business Account"
+msgstr ""
+
+#: pages/projectSettingsPage.php:763
+msgid "Buttons on the Preferences screen"
+msgstr ""
+
+#: inc.php:176
+msgid "Buy"
+msgstr ""
+
+#: pages/subscriptionPage.php:81
+msgid "Buy a new plan"
+msgstr ""
+
+#: pages/projectSettingsPage.php:858
+msgid ""
+"By default the banner uses our wording, translated into every language we "
+"support. Fill these in to say something of your own instead. Leave a field "
+"empty to keep ours."
+msgstr ""
+
+#: pages/projectSettingsPage.php:137
+msgid "California"
+msgstr ""
+
+#: inc.php:665
+msgid "Can be linked from your privacy policy or cookie policy"
+msgstr ""
+
+#: inc.php:218 pages/projectSettingsPage.php:39
+msgid "Canada"
+msgstr ""
+
+#: pages/projectSettingsPage.php:39
+msgid "Canada (PIPEDA)"
+msgstr ""
+
+#: inc.php:216
+msgid "Canada — TCF + GPP TCF-CA"
+msgstr ""
+
+#: inc.php:66 inc.php:250 inc.php:547 pages/deleteAccountPage.php:40
+#: pages/paymentPage.php:67 pages/projectSettingsPage.php:394
+#: pages/projectSettingsPage.php:714 pages/projectSettingsPage.php:1265
+#: pages/subscriptionPage.php:76 pages/updateEmailPage.php:36
+#: pages/updateUserSettingsPage.php:110 pages/userSettingsPage.php:57
+msgid "Cancel"
+msgstr ""
+
+#: inc.php:180
+msgid "Cancel current plan and subscribe to [PlanName] plan"
+msgstr ""
+
+#: inc.php:169 pages/subscriptionPage.php:22 pages/subscriptionPage.php:31
+msgid "Cancel Subscription"
+msgstr ""
+
+#: inc.php:171
+msgid "Cancelling..."
+msgstr ""
+
+#: inc.php:464
+msgid "Category"
+msgstr ""
+
+#: inc.php:463
+msgid "Category and storage breakdown"
+msgstr ""
+
+#: inc.php:678
+msgid "CCPA transparency requirements"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1032
+msgid "Center"
+msgstr ""
+
+#: pages/projectSettingsPage.php:249
+msgid "Change display language using client location and browser language"
+msgstr ""
+
+#: pages/userSettingsPage.php:58
+msgid "Change email address"
+msgstr ""
+
+#: pages/updateEmailPage.php:24
+msgid "Change your email address"
+msgstr ""
+
+#: inc.php:497
+msgid "Changed"
+msgstr ""
+
+#: pages/projectSettingsPage.php:869
+msgid "Changes appear on your site within a few minutes."
+msgstr ""
+
+#: pages/cookieManagerPage.php:22
+msgid ""
+"Check that every tracker is in the right category: Essential trackers are "
+"never blocked, so keep that category for what your website needs to work. "
+"You can edit a tracker (later scans keep your changes) or add one the "
+"scanner cannot see. The Cookie Scanner finds new trackers."
+msgstr ""
+
+#: inc.php:376
+msgid "Check these Consent Mode settings:"
+msgstr ""
+
+#: inc.php:390
+msgid "Check these consent settings:"
+msgstr ""
+
+#: inc.php:450
+msgid "Checking publication status..."
+msgstr ""
+
+#: inc.php:82
+msgid "Choice"
+msgstr ""
+
+#: pages/documentsPage.php:50
+msgid ""
+"Choose a document and a language, fill in your company details and generate "
+"it. Your company details are saved for the website you choose and used in "
+"every document."
+msgstr ""
+
+#: pages/projectSettingsPage.php:909
+msgid "Choose a language"
+msgstr ""
+
+#: pages/projectSettingsPage.php:911
+msgid ""
+"Choose a language to write its own heading and description. Empty fields "
+"use the base language, then default wording, then our translated text. Text "
+"is not translated automatically."
+msgstr ""
+
+#: pages/paymentPage.php:26
+msgid "Choose a payment method"
+msgstr ""
+
+#: pages/projectSettingsPage.php:540
+msgid ""
+"Choose at least one IAB vendor, or choose \"All IAB vendors and Google ad "
+"technology providers\"."
+msgstr ""
+
+#: inc.php:482
+msgid "Choose two scans of the same page URL."
+msgstr ""
+
+#: pages/projectSettingsPage.php:501
+msgid ""
+"Choose which IAB TCF vendors and which of Google's ad technology providers "
+"your visitors are told about and can consent to. Vendors you leave out are "
+"not listed or counted in the consent popup and never receive consent or "
+"legitimate interest."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1019
+msgid "Christmas"
+msgstr ""
+
+#: inc.php:124 pages/updateUserSettingsPage.php:77
+#: pages/updateUserSettingsPage.php:79 pages/userSettingsPage.php:46
+msgid "City"
+msgstr ""
+
+#: pages/projectSettingsPage.php:711
+msgid "Clear all"
+msgstr ""
+
+#: pages/projectSettingsPage.php:920
+msgid "Clear selected wording"
+msgstr ""
+
+#: inc.php:532
+msgid "Click \"Add Cookie\" to create your first cookie entry"
+msgstr ""
+
+#: inc.php:341 pages/consentLogsPage.php:52
+msgid "Client ID"
+msgstr ""
+
+#: inc.php:86 inc.php:537 pages/projectSettingsPage.php:676
+#: pages/subscriptionPage.php:23 pages/subscriptionPage.php:32
+msgid "Close"
+msgstr ""
+
+#: pages/userSettingsPage.php:60
+msgid "Close my account"
+msgstr ""
+
+#: inc.php:692
+msgid "Close Preview"
+msgstr ""
+
+#: inc.php:51
+msgid ""
+"Collect separate permissions on contact, newsletter and registration forms."
+msgstr ""
+
+#: pages/projectSettingsPage.php:833
+msgid "Collect visitor statistics"
+msgstr ""
+
+#: pages/projectSettingsPage.php:139
+msgid "Colorado"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:35 pages/userSettingsPage.php:30
+msgid "Company"
+msgstr ""
+
+#: pages/documentsPage.php:92
+msgid "Company details"
+msgstr ""
+
+#: pages/documentsPage.php:31
+msgid "Company Legal Entity"
+msgstr ""
+
+#: pages/documentsPage.php:29 pages/updateUserSettingsPage.php:37
+msgid "Company Name"
+msgstr ""
+
+#: pages/documentsPage.php:34
+msgid "Company Registration Number"
+msgstr ""
+
+#: inc.php:480 pages/cookieManagerPage.php:55
+msgid "Compare scan results"
+msgstr ""
+
+#: inc.php:504
+msgid "Compare scans"
+msgstr ""
+
+#: inc.php:511
+msgid "Comparing scans..."
+msgstr ""
+
+#: inc.php:507
+msgid "Complete"
+msgstr ""
+
+#: inc.php:558
+msgid "Completed"
+msgstr ""
+
+#: inc.php:307
+msgid "Completion rate"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1230
+msgid "Configure"
+msgstr ""
+
+#: pages/projectSettingsPage.php:675
+msgid "Configure Consent &amp; Privacy"
+msgstr ""
+
+#: inc.php:538
+msgid "Configure Scan"
+msgstr ""
+
+#: pages/projectSettingsPage.php:141
+msgid "Connecticut"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1199 pages/projectSettingsPage.php:1229
+msgid "Consent &amp; Privacy"
+msgstr ""
+
+#: pages/projectSettingsPage.php:727
+msgid "Consent banner buttons"
+msgstr ""
+
+#: inc.php:295
+msgid "Consent by region"
+msgstr ""
+
+#: inc.php:351
+msgid "Consent decisions per day"
+msgstr ""
+
+#: inc/initPages.php:66 pages/consentLogsPage.php:15
+msgid "Consent Logs"
+msgstr ""
+
+#: inc.php:383 pages/projectSettingsPage.php:391
+msgid ""
+"Consent Mode is on, but Tracker categories (cookie consent) is off in every "
+"region: visitors are never asked about Analytics or Marketing, and Google "
+"gets an answer only where IAB TCF runs. Save anyway?"
+msgstr ""
+
+#: inc.php:378
+msgid ""
+"Consent Mode is on, but Tracker categories (cookie consent) is off in every "
+"region: visitors are never asked about Analytics or Marketing, so Google "
+"gets an answer only where IAB TCF runs."
+msgstr ""
+
+#: pages/projectSettingsPage.php:282
+msgid "Consent Mode needs the tracker categories."
+msgstr ""
+
+#: pages/projectSettingsPage.php:291
+msgid "Consent Mode options"
+msgstr ""
+
+#: inc.php:142
+msgid "Consent not required"
+msgstr ""
+
+#: inc.php:345
+msgid "Consent over time"
+msgstr ""
+
+#: pages/projectSettingsPage.php:776
+msgid "Consent popup design"
+msgstr ""
+
+#: pages/projectSettingsPage.php:781
+msgctxt "consent popup design"
+msgid "Classic"
+msgstr ""
+
+#: pages/projectSettingsPage.php:782
+msgctxt "consent popup design"
+msgid "New"
+msgstr ""
+
+#: inc.php:54 inc.php:281
+msgid "Consent records"
+msgstr ""
+
+#: inc.php:287
+msgid "Consent records deleted: "
+msgstr ""
+
+#: inc.php:143
+msgid "Consent requested"
+msgstr ""
+
+#: inc.php:342 pages/consentLogsPage.php:53
+msgid "Consent State"
+msgstr ""
+
+#: inc.php:60
+msgid "Consent wording"
+msgstr ""
+
+#: inc.php:177
+msgid "Contact Us"
+msgstr ""
+
+#: pages/projectSettingsPage.php:907
+msgid "Content language"
+msgstr ""
+
+#: pages/startPage.php:34 pages/updateEmailPage.php:37
+msgid "Continue"
+msgstr ""
+
+#: pages/projectSettingsPage.php:333
+msgid ""
+"Control whether Google Analytics automatically sends page view events or "
+"visitor will select them."
+msgstr ""
+
+#: inc.php:531
+msgid "cookie"
+msgstr ""
+
+#: inc.php:578
+msgid "Cookie added successfully!"
+msgstr ""
+
+#: inc.php:232
+msgid "Cookie categories only, no IAB TCF/GPP."
+msgstr ""
+
+#: inc.php:621
+msgid "Cookie Declaration Script"
+msgstr ""
+
+#: inc.php:582
+msgid "Cookie deleted successfully!"
+msgstr ""
+
+#: inc.php:600
+msgid "Cookie Details:"
+msgstr ""
+
+#: inc.php:679
+msgid "Cookie law disclosure obligations"
+msgstr ""
+
+#: inc.php:186
+msgid "Cookie List"
+msgstr ""
+
+#: inc/initPages.php:60 pages/dashboardPage.php:68
+msgid "Cookie Manager"
+msgstr ""
+
+#: inc.php:581
+msgid "Cookie Name"
+msgstr ""
+
+#: inc.php:560
+msgid "Cookie name is required"
+msgstr ""
+
+#: inc.php:530
+msgid "Cookie Names"
+msgstr ""
+
+#: pages/documentsPage.php:22
+msgid "Cookie Policy"
+msgstr ""
+
+#: pages/cookieManagerPage.php:79
+msgid "Cookie policy text"
+msgstr ""
+
+#: pages/projectSettingsPage.php:182 pages/projectSettingsPage.php:202
+msgid "Cookie Policy URL"
+msgstr ""
+
+#: inc.php:512 inc/initPages.php:62 pages/cookieScannerPage.php:21
+msgid "Cookie Scanner"
+msgstr ""
+
+#: inc.php:533
+msgid "Cookie Scanner IP Addresses"
+msgstr ""
+
+#: inc.php:579
+msgid "Cookie updated successfully!"
+msgstr ""
+
+#: inc.php:256
+msgid "Cookies and trackers on this site"
+msgstr ""
+
+#: inc.php:529
+msgid "Cookies Found"
+msgstr ""
+
+#: inc.php:594
+msgid "Cookies ready to delete"
+msgstr ""
+
+#: inc.php:91 inc.php:266
+msgid "Copied"
+msgstr ""
+
+#: inc.php:577
+msgid "Copied!"
+msgstr ""
+
+#: inc.php:90 pages/cookieManagerPage.php:84
+msgid "Copy"
+msgstr ""
+
+#: inc.php:650
+msgid "Copy Script"
+msgstr ""
+
+#: inc.php:651
+msgid "Copy Script Tag"
+msgstr ""
+
+#: inc.php:669
+msgid ""
+"Copy the script tag from the \"Script Code\" tab. This is a simple one-line "
+"HTML tag that you'll add to your website."
+msgstr ""
+
+#: inc.php:536
+msgid "Copy to Clipboard"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1018
+msgid "Corporate Blue"
+msgstr ""
+
+#: inc.php:268
+msgid "Could not build the text. Try again."
+msgstr ""
+
+#: inc.php:611
+msgid "Could not extract script URL"
+msgstr ""
+
+#: inc.php:315
+msgid "Could not load consent logs. Please try again."
+msgstr ""
+
+#: includes/class-fc-api.php:301 includes/class-fc-api.php:661
+msgid "Could not reach FlexyConsent. Please try again."
+msgstr ""
+
+#: inc.php:275
+msgid "Could not reach the server. Try again."
+msgstr ""
+
+#: inc.php:300
+msgid ""
+"Countries and states with only a few visitors are grouped as \"Other\", so "
+"no single visitor can be identified from this table."
+msgstr ""
+
+#: inc.php:125 pages/documentsPage.php:33 pages/projectSettingsPage.php:1132
+#: pages/updateUserSettingsPage.php:89 pages/userSettingsPage.php:47
+msgid "Country"
+msgstr ""
+
+#: inc.php:455
+msgid ""
+"Counts include declared cookies, storage entries, and network requests. "
+"They do not count cookies set in a visitor browser."
+msgstr ""
+
+#: pages/projectSettingsPage.php:834
+msgid ""
+"Counts page views, consent popup views and visitors for your dashboard, "
+"using a random ID stored in the visitor's browser. When off, FlexyConsent "
+"records no page views or visitors and stores no ID in the visitor's browser "
+"until they make a choice. Each choice is still recorded as proof of "
+"consent, so the Accept and Reject counts and the consent logs keep working."
+msgstr ""
+
+#: pages/projectSettingsPage.php:659
+msgid "Coverage Map"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1022
+msgid "Crave"
+msgstr ""
+
+#: pages/projectSettingsPage.php:454
+msgid "Create profiles for personalised advertising"
+msgstr ""
+
+#: pages/projectSettingsPage.php:456
+msgid "Create profiles to personalise content"
+msgstr ""
+
+#: inc.php:557
+msgid "Created"
+msgstr ""
+
+#: inc.php:151
+msgid "Current Plan"
+msgstr ""
+
+#: inc.php:462 inc.php:602
+msgid "Custom"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1096
+msgid "Custom CSS"
+msgstr ""
+
+#: inc.php:89
+msgid "Custom form integration"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1048
+msgid "Custom icon"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1043
+msgid "Custom logo"
+msgstr ""
+
+#: inc.php:251
+msgid "Custom Range"
+msgstr ""
+
+#: inc.php:288
+msgid "daily rows kept and now anonymous: "
+msgstr ""
+
+#: pages/projectSettingsPage.php:1007
+msgid "Dark"
+msgstr ""
+
+#: inc.php:148 inc/initPages.php:48
+msgid "Dashboard"
+msgstr ""
+
+#: pages/documentsPage.php:21
+msgid "Data Processing Agreement (DPA)"
+msgstr ""
+
+#: inc.php:339 inc.php:355 pages/consentLogsPage.php:50
+msgid "Date"
+msgstr ""
+
+#: inc.php:280
+msgid "Days with activity"
+msgstr ""
+
+#: pages/paymentPage.php:49
+msgid "Debit or Credit Card"
+msgstr ""
+
+#: inc.php:421
+msgid "Decisions"
+msgstr ""
+
+#: inc.php:418
+msgid "Decisions by source"
+msgstr ""
+
+#: inc.php:350
+msgid "Decisions per day"
+msgstr ""
+
+#: inc.php:472
+msgid "Declaration generated"
+msgstr ""
+
+#: inc.php:490
+msgid "Declared retention"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1005
+msgid "Default"
+msgstr ""
+
+#: pages/projectSettingsPage.php:243
+msgid "Default consent management language for website visitors"
+msgstr ""
+
+#: pages/projectSettingsPage.php:145
+msgid "Delaware"
+msgstr ""
+
+#: inc/initPages.php:58 pages/deleteAccountPage.php:41
+msgid "Delete Account"
+msgstr ""
+
+#: pages/deleteAccountPage.php:25
+msgid "Delete account"
+msgstr ""
+
+#: inc.php:67
+msgid "Delete form"
+msgstr ""
+
+#: inc.php:588
+msgid "Delete selected ([Count])"
+msgstr ""
+
+#: inc.php:589
+msgid "Delete the selected cookies ([Count])? This cannot be undone."
+msgstr ""
+
+#: inc.php:68
+msgid "Delete this form? Existing consent records will be preserved."
+msgstr ""
+
+#: inc.php:590
+msgid "Deleted cookies: [Count]"
+msgstr ""
+
+#: inc.php:564
+msgid "Description"
+msgstr ""
+
+#: inc.php:563
+msgid "Description and Purpose"
+msgstr ""
+
+#: inc.php:565
+msgid "Description will be saved for the selected language"
+msgstr ""
+
+#: pages/projectSettingsPage.php:620
+msgid "Detailed"
+msgstr ""
+
+#: pages/projectSettingsPage.php:643
+msgid "Detailed (with sub-purposes)"
+msgstr ""
+
+#: inc.php:503
+msgid ""
+"Detailed comparisons are available for new scans. Earlier scan logs are not "
+"reconstructed from the current inventory."
+msgstr ""
+
+#: pages/projectSettingsPage.php:461
+msgid "Develop and improve services"
+msgstr ""
+
+#: inc.php:130
+msgid "Disabled (Consent window will not be displayed on your website)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:631
+msgid "Display"
+msgstr ""
+
+#: inc.php:196
+msgid "Display Name"
+msgstr ""
+
+#: pages/projectSettingsPage.php:936
+msgid "Display privacy button"
+msgstr ""
+
+#: pages/projectSettingsPage.php:616
+msgid "Displaying the sale, sharing or use of personal data"
+msgstr ""
+
+#: pages/projectSettingsPage.php:630 pages/projectSettingsPage.php:641
+msgid "Do not display"
+msgstr ""
+
+#: inc.php:105
+msgid "Document generated successfully."
+msgstr ""
+
+#: pages/cookieManagerPage.php:89 pages/documentsPage.php:49
+msgid "Document Generator"
+msgstr ""
+
+#: inc.php:106
+msgid "Document saved and download started successfully."
+msgstr ""
+
+#: inc/initPages.php:64
+msgid "Documents"
+msgstr ""
+
+#: inc.php:340 inc.php:487 pages/consentLogsPage.php:51
+#: pages/projectSettingsPage.php:181
+msgid "Domain"
+msgstr ""
+
+#: inc.php:279
+msgid "Domains"
+msgstr ""
+
+#: pages/startPage.php:29
+msgid ""
+"Don't let consent management intimidate you. Protect your users' privacy "
+"with an affordable CMP without compromising security. Continue now to set "
+"up your consent banner, then pick a plan that suits you on the Subscription "
+"page."
+msgstr ""
+
+#: pages/paymentPage.php:53
+msgid "Downgrade to free package"
+msgstr ""
+
+#: pages/documentsPage.php:116
+msgid "Download HTML"
+msgstr ""
+
+#: inc.php:540
+msgid "Download Page URL"
+msgstr ""
+
+#: inc.php:282
+msgid "Download their data (JSON)"
+msgstr ""
+
+#: inc.php:104
+msgid "Downloading..."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1092
+msgid "e.g. 16px, 1rem, 1em"
+msgstr ""
+
+#: inc.php:420
+msgid ""
+"Each visitor counts once per day, under the source of their last decision "
+"that day. \"Not recorded\" means the decision was made before 24 September "
+"2026 or through an older cached version of the banner."
+msgstr ""
+
+#: inc.php:494
+msgid "Earlier scan"
+msgstr ""
+
+#: inc.php:64
+msgid "Edit"
+msgstr ""
+
+#: inc.php:607
+msgid "Edit Cookie"
+msgstr ""
+
+#: pages/documentsPage.php:28
+msgid "Effective Date"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1020
+msgid "Elegant"
+msgstr ""
+
+#: pages/documentsPage.php:35 pages/updateUserSettingsPage.php:29
+#: pages/updateUserSettingsPage.php:31 pages/userSettingsPage.php:28
+msgid "Email"
+msgstr ""
+
+#: pages/projectSettingsPage.php:300
+msgid "Enable Ads Data Redaction"
+msgstr ""
+
+#: pages/projectSettingsPage.php:685
+msgid "Enable advertising consents (IAB TCF)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:806
+msgid "Enable auto blocker"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1183
+msgid "Enable Consent Management"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1067
+msgid "Enable customization"
+msgstr ""
+
+#: inc.php:52
+msgid "Enable form consent collection"
+msgstr ""
+
+#: pages/projectSettingsPage.php:321
+msgid "Enable Restricted Data Processing"
+msgstr ""
+
+#: pages/projectSettingsPage.php:585
+msgid "Enable United States regulations (GPP)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:293
+msgid "Enable URL Passthrough"
+msgstr ""
+
+#: pages/projectSettingsPage.php:295
+msgid ""
+"Enable URL passthrough to allow Google Analytics to track URL parameters "
+"across pages during navigation."
+msgstr ""
+
+#: pages/projectSettingsPage.php:695
+msgid "Enable US regulations (GPP)"
+msgstr ""
+
+#: inc.php:129
+msgid "Enabled"
+msgstr ""
+
+#: inc.php:92
+msgid ""
+"Enter a form name, a valid form selector and a name and wording for every "
+"purpose."
+msgstr ""
+
+#: pages/projectSettingsPage.php:221 pages/projectSettingsPage.php:224
+#: pages/projectSettingsPage.php:1044 pages/projectSettingsPage.php:1049
+msgid "Enter a URL"
+msgstr ""
+
+#: pages/documentsPage.php:31
+msgid "Enter company legal entity"
+msgstr ""
+
+#: pages/documentsPage.php:34
+msgid "Enter company registration number"
+msgstr ""
+
+#: pages/documentsPage.php:36
+msgid "Enter contact phone number"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1101
+msgid "Enter CSS code"
+msgstr ""
+
+#: inc.php:541
+msgid "Enter the URL of the page you want to scan for cookies"
+msgstr ""
+
+#: inc.php:539
+msgid ""
+"Enter the URL of the page you want to scan for cookies. Our scanner will "
+"analyze the page and detect the cookies being used."
+msgstr ""
+
+#: pages/documentsPage.php:32
+msgid "Enter your company address"
+msgstr ""
+
+#: pages/documentsPage.php:29
+msgid "Enter your company name"
+msgstr ""
+
+#: pages/documentsPage.php:33
+msgid "Enter your country"
+msgstr ""
+
+#: pages/documentsPage.php:35
+msgid "Enter your email"
+msgstr ""
+
+#: pages/documentsPage.php:30
+msgid "Enter your service name"
+msgstr ""
+
+#: inc.php:285
+msgid "Erase failed. Nothing was deleted."
+msgstr ""
+
+#: inc.php:283
+msgid "Erase this record"
+msgstr ""
+
+#: inc.php:284
+msgid ""
+"Erase this visitor’s record? Their identifier and consent choice are "
+"deleted and cannot be recovered. Your daily reports keep their numbers."
+msgstr ""
+
+#: inc.php:648
+msgid "Error"
+msgstr ""
+
+#: inc.php:190 inc.php:474
+msgid "Essential"
+msgstr ""
+
+#: inc.php:519
+msgid "Essential and functional cookies"
+msgstr ""
+
+#: inc.php:204
+msgid "Europe / EEA, UK & Switzerland"
+msgstr ""
+
+#: pages/projectSettingsPage.php:37
+msgid "European Union"
+msgstr ""
+
+#: pages/projectSettingsPage.php:37
+msgid "European Union / European Economic Area / United Kingdom"
+msgstr ""
+
+#: inc.php:368 pages/projectSettingsPage.php:38
+msgid "European Union / European Economic Area / United Kingdom / Switzerland"
+msgstr ""
+
+#: pages/projectSettingsPage.php:817
+msgid "Everywhere"
+msgstr ""
+
+#: inc.php:200
+msgid "Examples: Session, 30 days, 1 year, 2 years, etc."
+msgstr ""
+
+#: inc.php:440
+msgid ""
+"Expected a JSON array of cookies, or an object with a \"resources\" array."
+msgstr ""
+
+#: inc.php:435
+msgid "Export"
+msgstr ""
+
+#: pages/consentLogsPage.php:21
+msgid "Export CSV"
+msgstr ""
+
+#: pages/dashboardPage.php:44
+msgid "Export data"
+msgstr ""
+
+#: inc.php:77
+msgid "Export loaded records"
+msgstr ""
+
+#: inc.php:647
+msgid "Failed to load script"
+msgstr ""
+
+#: inc.php:680
+msgid "Features"
+msgstr ""
+
+#: inc.php:499
+msgid "Field"
+msgstr ""
+
+#: inc.php:111
+msgid "Fill in all required fields marked with *"
+msgstr ""
+
+#: inc.php:515
+msgid "Firewall Setup Required:"
+msgstr ""
+
+#: inc.php:277
+msgid "First seen"
+msgstr ""
+
+#: pages/projectSettingsPage.php:174
+msgid ""
+"FlexyConsent only works on the domains listed here. Enter root domains "
+"without \"www\" or \"https://\". The cookie and privacy policy links are "
+"set per domain and are shown to visitors of that domain."
+msgstr ""
+
+#: includes/class-fc-api.php:704
+msgid "FlexyConsent returned an error."
+msgstr ""
+
+#: includes/class-fc-api.php:248 includes/class-fc-api.php:316
+msgid "FlexyConsent returned an unreadable response."
+msgstr ""
+
+#: pages/cookieManagerPage.php:21
+msgid ""
+"FlexyConsent uses this list in three places: the tracker list in your "
+"consent popup, the auto-blocker (a tracker in a category the visitor has "
+"not accepted is blocked), and the cookie declaration you can embed in your "
+"cookie policy."
+msgstr ""
+
+#: pages/projectSettingsPage.php:152
+msgid "Florida"
+msgstr ""
+
+#: inc.php:364
+msgid "Follows IAB TCF"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1073
+msgid "Font family"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1088
+msgid "Font size"
+msgstr ""
+
+#: inc.php:543
+msgid ""
+"For best results, scan your homepage or a page that loads all your tracking "
+"scripts and cookies."
+msgstr ""
+
+#: pages/projectSettingsPage.php:561
+msgid ""
+"For countries without a consent framework (IAB TCF or GPP). On: ad code "
+"loads before the visitor answers the banner. Google's ads stay "
+"non-personalised until the visitor accepts, and the other ad networks on "
+"the IAB list load with their cookies whatever the visitor decides. Off "
+"(strict): no ad code loads until the visitor accepts. Analytics, "
+"advertisers' pixels and embedded content wait for consent either way."
+msgstr ""
+
+#: pages/projectSettingsPage.php:468
+msgid ""
+"For each purpose, you can require every vendor to ask for consent instead "
+"of relying on legitimate interest, or not allow the purpose on this website "
+"at all. FlexyConsent writes your choice into the TC string, and the consent "
+"popup no longer offers what you have restricted."
+msgstr ""
+
+#: inc.php:573
+msgid "For example, if the third-party script that sets this cookie is:"
+msgstr ""
+
+#: inc.php:50 pages/projectSettingsPage.php:1211
+msgid "Form consents"
+msgstr ""
+
+#: inc.php:57
+msgid "Form CSS selector"
+msgstr ""
+
+#: inc.php:56
+msgid "Form name"
+msgstr ""
+
+#: inc.php:69
+msgid "Form settings saved."
+msgstr ""
+
+#: inc.php:636
+msgid "Formatting suited to GDPR and CCPA disclosures"
+msgstr ""
+
+#: inc.php:53
+msgid "Forms"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:41 pages/updateUserSettingsPage.php:43
+#: pages/userSettingsPage.php:29
+msgid "Full Name"
+msgstr ""
+
+#: inc.php:205
+msgid "GDPR / UK GDPR / FADP"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1196
+msgid "General"
+msgstr ""
+
+#: inc.php:631
+msgid ""
+"Generate a script tag that displays your cookie declaration tables on your "
+"website. This helps you comply with GDPR, CCPA, and other privacy "
+"regulations by providing transparent information about all cookies used on "
+"your site."
+msgstr ""
+
+#: pages/documentsPage.php:104
+msgid "Generate Document"
+msgstr ""
+
+#: inc.php:630
+msgid "Generate Script for Your Website"
+msgstr ""
+
+#: inc.php:458
+msgid "Generated declaration"
+msgstr ""
+
+#: inc.php:103
+msgid "Generating..."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1205
+msgid "Geo Preview"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1016
+msgid "Glassmorphism"
+msgstr ""
+
+#: pages/projectSettingsPage.php:270 pages/projectSettingsPage.php:388
+msgid "Google & Microsoft Consent Mode"
+msgstr ""
+
+#: pages/projectSettingsPage.php:512
+msgid ""
+"Google (IAB vendor 755) is not selected. Where IAB TCF applies, Google ads "
+"on this website then get no consent and are served as limited ads at most."
+msgstr ""
+
+#: pages/projectSettingsPage.php:518
+msgid "Google ad technology providers"
+msgstr ""
+
+#: inc.php:366
+msgid "Google additional consent"
+msgstr ""
+
+#: inc.php:374
+msgid ""
+"Google and Microsoft get the visitor's answer from tracker categories or "
+"IAB TCF in: [regions]."
+msgstr ""
+
+#: pages/projectSettingsPage.php:309
+msgid ""
+"Google Signals includes cross-device reporting, remarketing, and other data "
+"collection for signed-in users."
+msgstr ""
+
+#: pages/projectSettingsPage.php:522
+msgid ""
+"Google's providers are disclosed through Google's Additional Consent "
+"string. Choose the providers that actually serve or measure ads on this "
+"website."
+msgstr ""
+
+#: inc.php:331 pages/consentLogsPage.php:55
+msgid "GPC opt-out"
+msgstr ""
+
+#: inc.php:227
+msgid "GPP US state opt-outs"
+msgstr ""
+
+#: inc.php:83
+msgid "Granted"
+msgstr ""
+
+#: inc.php:664
+msgid "Helps you comply with transparency requirements"
+msgstr ""
+
+#: pages/projectSettingsPage.php:747
+msgid "Hide empty cookie categories"
+msgstr ""
+
+#: pages/projectSettingsPage.php:739
+msgid "Hide the close (×) button until the visitor makes a choice"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1011
+msgid "High Contrast"
+msgstr ""
+
+#: inc.php:667
+msgid "How to Add Cookie Declaration to Your Website"
+msgstr ""
+
+#: inc.php:655
+msgid "How to Add to Your Website"
+msgstr ""
+
+#: inc.php:654
+msgid "HTML Script Tag"
+msgstr ""
+
+#: inc.php:429
+msgid "HTTP Cookie"
+msgstr ""
+
+#: inc.php:466
+msgid "HTTP cookie"
+msgstr ""
+
+#: inc.php:570
+msgid "https://www.google-analytics.com/analytics.js"
+msgstr ""
+
+#: pages/projectSettingsPage.php:409
+msgid "IAB TCF (Advertising)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:515
+msgid "IAB vendors"
+msgstr ""
+
+#: inc.php:599
+msgid "If a later scan finds a cookie again, it is listed again."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1296
+msgid ""
+"If a visitor asks what you hold about them, or asks you to delete it, look "
+"up their record here. You are the data controller; this tool is how we help "
+"you answer. The key is the value stored in that visitor's browser — they "
+"can read it from the consent panel on your site."
+msgstr ""
+
+#: inc.php:571
+msgid ""
+"If no script url provided, the cookie shouldn't be marked as essential."
+msgstr ""
+
+#: pages/subscriptionPage.php:27
+msgid ""
+"If you cancel your subscription, the subscription will continue until the "
+"end of the term but will not be renewed."
+msgstr ""
+
+#: pages/projectSettingsPage.php:416
+msgid ""
+"If your website does not show ads, you do not need advertising (IAB TCF) "
+"consent — unselect all regions below to disable this section."
+msgstr ""
+
+#: inc.php:434
+msgid "Import"
+msgstr ""
+
+#: inc.php:442
+msgid "Import complete: [added] added, [replaced] replaced."
+msgstr ""
+
+#: inc.php:544
+msgid "Important"
+msgstr ""
+
+#: inc.php:545
+msgid "Important:"
+msgstr ""
+
+#: inc.php:387
+msgid ""
+"In [regions] the tracker categories are off and IAB TCF does not run, so "
+"visitors there are never asked about Analytics or Marketing. Consent Mode "
+"sends Google and Microsoft the visitor's category choice (Analytics → "
+"analytics_storage; Marketing → ad_storage and ad_user_data; Marketing with "
+"Personalization → ad_personalization), and where no categories are asked "
+"there is no choice to send: Google's and Microsoft's tags keep their "
+"page-load default there — everything denied, except ad_storage where "
+"relaxed mode applies."
+msgstr ""
+
+#: inc.php:469
+msgid "IndexedDB"
+msgstr ""
+
+#: pages/projectSettingsPage.php:51
+msgid "India"
+msgstr ""
+
+#: pages/projectSettingsPage.php:51
+msgid "India (DPDP Act)"
+msgstr ""
+
+#: inc.php:677
+msgid "Information for GDPR Article 13 notices"
+msgstr ""
+
+#: inc.php:445 pages/cookieManagerPage.php:48
+msgid "Inventory and publication"
+msgstr ""
+
+#: inc.php:118 pages/updateUserSettingsPage.php:50
+#: pages/userSettingsPage.php:39
+msgid "Invoice Info"
+msgstr ""
+
+#: pages/projectSettingsPage.php:146
+msgid "Iowa"
+msgstr ""
+
+#: inc.php:535
+msgid "IP Addresses"
+msgstr ""
+
+#: pages/projectSettingsPage.php:45
+msgid "Japan"
+msgstr ""
+
+#: pages/projectSettingsPage.php:45
+msgid "Japan (APPI)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:241 pages/projectSettingsPage.php:1141
+msgid "Language"
+msgstr ""
+
+#: inc.php:624
+msgid "Language of the cookie list"
+msgstr ""
+
+#: inc.php:629
+msgid "Language settings saved."
+msgstr ""
+
+#: pages/projectSettingsPage.php:906
+msgid "Language-specific wording"
+msgstr ""
+
+#: inc.php:245
+msgid "Last 30 Days"
+msgstr ""
+
+#: inc.php:248
+msgid "Last 365 Days"
+msgstr ""
+
+#: inc.php:242
+msgid "Last 7 Days"
+msgstr ""
+
+#: inc.php:244
+msgid "Last Month"
+msgstr ""
+
+#: inc.php:278
+msgid "Last seen"
+msgstr ""
+
+#: inc.php:596
+msgid "Last seen: [Date]"
+msgstr ""
+
+#: pages/documentsPage.php:27
+msgid "Last Updated"
+msgstr ""
+
+#: inc.php:247
+msgid "Last Year"
+msgstr ""
+
+#: inc.php:495
+msgid "Later scan"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1014
+msgid "Lavender"
+msgstr ""
+
+#: pages/projectSettingsPage.php:993 pages/projectSettingsPage.php:1202
+msgid "Layout Properties"
+msgstr ""
+
+#: pages/projectSettingsPage.php:914 pages/projectSettingsPage.php:918
+msgid "Leave empty to use fallback wording"
+msgstr ""
+
+#: pages/projectSettingsPage.php:863 pages/projectSettingsPage.php:867
+msgid "Leave empty to use our wording"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1031
+msgid "Left"
+msgstr ""
+
+#: inc.php:661
+msgid ""
+"Legal compliance regulations like GDPR, CCPA, and other privacy laws "
+"require websites to provide transparent information about all cookies they "
+"use. This script generates a professional cookie declaration tables that:"
+msgstr ""
+
+#: inc.php:627
+msgid "Let visitors change the language on the cookie list"
+msgstr ""
+
+#: inc.php:209
+msgid "LGPD + publisher-enabled global TCF"
+msgstr ""
+
+#: pages/projectSettingsPage.php:755
+msgid "List trackers one by one in the consent popup"
+msgstr ""
+
+#: inc.php:662
+msgid "Lists all cookies used on your website in organized tables"
+msgstr ""
+
+#: inc.php:690
+msgid "Live Preview - Exactly How It Will Look on Your Website"
+msgstr ""
+
+#: inc.php:76 pages/consentLogsPage.php:68
+msgid "Load more"
+msgstr ""
+
+#: inc.php:506
+msgid "Load more scans"
+msgstr ""
+
+#: inc.php:620
+msgid "Loading cookie declaration preview..."
+msgstr ""
+
+#: pages/cookieManagerPage.php:32 pages/cookieScannerPage.php:29
+#: pages/documentsPage.php:60
+msgid "Loading domains..."
+msgstr ""
+
+#: pages/cookieManagerPage.php:39 pages/documentsPage.php:66
+msgid "Loading languages..."
+msgstr ""
+
+#: inc.php:619
+msgid "Loading preview..."
+msgstr ""
+
+#: inc.php:509
+msgid "Loading scan details..."
+msgstr ""
+
+#: inc.php:550
+msgid "Loading scan status..."
+msgstr ""
+
+#: inc.php:643
+msgid "Loading script..."
+msgstr ""
+
+#: inc.php:396
+msgid "Loading the vendor lists…"
+msgstr ""
+
+#: inc.php:642 pages/consentLogsPage.php:41
+msgid "Loading..."
+msgstr ""
+
+#: inc.php:71
+msgid "Loading…"
+msgstr ""
+
+#: inc.php:430 inc.php:467
+msgid "Local Storage"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1303
+msgid "Look up"
+msgstr ""
+
+#: inc.php:273
+msgid "Looking…"
+msgstr ""
+
+#: inc.php:306
+msgid "Made a choice"
+msgstr ""
+
+#: inc.php:546
+msgid "Make sure our scanner IP addresses are whitelisted in your firewall"
+msgstr ""
+
+#: inc.php:193 inc.php:477
+msgid "Marketing"
+msgstr ""
+
+#: inc.php:521
+msgid "Marketing and advertising cookies"
+msgstr ""
+
+#: pages/projectSettingsPage.php:458
+msgid "Measure advertising performance"
+msgstr ""
+
+#: pages/projectSettingsPage.php:459
+msgid "Measure content performance"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1008
+msgid "Minimal"
+msgstr ""
+
+#: pages/projectSettingsPage.php:150
+msgid "Minnesota"
+msgstr ""
+
+#: inc.php:681
+msgid "Mobile responsive design"
+msgstr ""
+
+#: inc.php:634
+msgid "Mobile-responsive design"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1013
+msgid "Mocha Mousse"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1006
+msgid "Modern"
+msgstr ""
+
+#: pages/projectSettingsPage.php:144
+msgid "Montana"
+msgstr ""
+
+#: inc.php:154
+msgid "Monthly"
+msgstr ""
+
+#: pages/projectSettingsPage.php:789
+msgid "Monthly scan report email"
+msgstr ""
+
+#: inc.php:197 inc.php:259 inc.php:486
+msgid "Name"
+msgstr ""
+
+#: inc.php:119 pages/updateUserSettingsPage.php:59
+#: pages/updateUserSettingsPage.php:61 pages/userSettingsPage.php:43
+msgid "Name On Invoice"
+msgstr ""
+
+#: pages/projectSettingsPage.php:151
+msgid "Nebraska"
+msgstr ""
+
+#: inc.php:375
+msgid ""
+"Neither tracker categories nor IAB TCF run in: [regions], so Google and "
+"Microsoft get no answer about them there."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1012
+msgid "Neon"
+msgstr ""
+
+#: inc.php:470
+msgid "Network request / pixel"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1023
+msgid "Neumorphism"
+msgstr ""
+
+#: pages/projectSettingsPage.php:818
+msgid "Never"
+msgstr ""
+
+#: pages/updateEmailPage.php:28 pages/updateEmailPage.php:30
+msgid "New email address"
+msgstr ""
+
+#: pages/projectSettingsPage.php:147
+msgid "New Hampshire"
+msgstr ""
+
+#: pages/projectSettingsPage.php:148
+msgid "New Jersey"
+msgstr ""
+
+#: inc.php:132
+msgid "New visitors"
+msgstr ""
+
+#: inc.php:496
+msgid "Newly observed"
+msgstr ""
+
+#: pages/consentLogsPage.php:73
+msgid "Next"
+msgstr ""
+
+#: inc.php:358
+msgid ""
+"No ad partners found on your website yet. The list fills in after your "
+"website is scanned."
+msgstr ""
+
+#: inc.php:309
+msgid "No clear difference between the two."
+msgstr ""
+
+#: inc.php:419
+msgid "No consent decisions in this date range."
+msgstr ""
+
+#: pages/consentLogsPage.php:80
+msgid "No consent decisions recorded yet."
+msgstr ""
+
+#: inc.php:348
+msgid "No consent decisions were recorded in this period."
+msgstr ""
+
+#: inc.php:222
+msgid "No consent popup — "
+msgstr ""
+
+#: inc.php:233
+msgid "No consent required"
+msgstr ""
+
+#: inc.php:367
+msgid "No consent signal"
+msgstr ""
+
+#: inc.php:528
+msgid "No cookies found"
+msgstr ""
+
+#: inc.php:644
+msgid "No domain selected"
+msgstr ""
+
+#: inc.php:73
+msgid "No form consent records yet."
+msgstr ""
+
+#: inc.php:72
+msgid "No forms configured yet."
+msgstr ""
+
+#: inc.php:398
+msgid "No longer on the list"
+msgstr ""
+
+#: inc.php:234
+msgid "No popup shown; only the privacy button, if enabled."
+msgstr ""
+
+#: pages/projectSettingsPage.php:210
+msgid ""
+"No privacy policy URL. Without it, the banner's privacy policy link opens "
+"your home page and the Preferences screen shows no privacy policy link. Add "
+"one so visitors in the regions above can read your privacy policy from the "
+"banner."
+msgstr ""
+
+#: inc.php:645
+msgid "No projects available"
+msgstr ""
+
+#: inc.php:276
+msgid "No record for that key on this project."
+msgstr ""
+
+#: pages/projectSettingsPage.php:474
+msgid "No restriction"
+msgstr ""
+
+#: inc.php:551
+msgid "No scans found for this domain"
+msgstr ""
+
+#: inc.php:689
+msgid "No script to copy"
+msgstr ""
+
+#: includes/class-fc-rest.php:265
+msgid "No settings to update."
+msgstr ""
+
+#: inc.php:441
+msgid "No usable cookies found in that file."
+msgstr ""
+
+#: inc.php:113 pages/projectSettingsPage.php:192
+msgid "No websites yet. Add one to start collecting consent."
+msgstr ""
+
+#: inc.php:228
+msgid "Non-blocking, opt-out model."
+msgstr ""
+
+#: pages/projectSettingsPage.php:478
+msgid "Not allowed"
+msgstr ""
+
+#: inc.php:333
+msgid "Not applied"
+msgstr ""
+
+#: inc.php:311
+msgid "not enough data yet"
+msgstr ""
+
+#: inc.php:84
+msgid "Not granted"
+msgstr ""
+
+#: inc.php:498
+msgid "Not observed in this scan"
+msgstr ""
+
+#: inc.php:493
+msgid ""
+"Not observed in this scan does not prove that a record was removed. Other "
+"pages, timing, or visitor choices can change what a scan sees."
+msgstr ""
+
+#: pages/projectSettingsPage.php:568
+msgid ""
+"Not offered in the EU/EEA/UK, Switzerland, the United States and Canada: "
+"their consent frameworks decide there."
+msgstr ""
+
+#: inc.php:328
+msgid "Not recorded"
+msgstr ""
+
+#: inc.php:337
+msgid "Not Required"
+msgstr ""
+
+#: inc.php:448 inc.php:449
+msgid "Not verified"
+msgstr ""
+
+#: inc.php:491
+msgid "Observed retention"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1009
+msgid "Ocean"
+msgstr ""
+
+#: inc.php:373
+msgid ""
+"Off: FlexyConsent sends no Consent Mode commands to Google or Microsoft. "
+"(The FlexyConsent Google Tag Manager template can still read the visitor's "
+"answer.)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1189
+msgid ""
+"On: the banner works only on your accepted websites (with their www and "
+"subdomains); a website you add under Websites is accepted. On any other "
+"site your code does nothing and that site is not added to your list. Turn "
+"it on if your code appears on sites that are not yours, for example after "
+"someone copied your pages. Before you turn it on, check that every website "
+"you use is listed: the banner stops showing on any other site, including "
+"preview and staging copies of your site (such as staging.example.com) that "
+"are not on the list."
+msgstr ""
+
+#: pages/projectSettingsPage.php:790
+msgid ""
+"Once a month, email a summary of the cookie scans and consent activity to "
+"the account owner's email address. An unsubscribe link is included in every "
+"report."
+msgstr ""
+
+#: inc.php:308
+msgid "One version is ahead."
+msgstr ""
+
+#: inc.php:641
+msgid "One-time setup, automatic updates."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1188
+msgid "Only show the banner on my listed websites"
+msgstr ""
+
+#: pages/projectSettingsPage.php:508
+msgid "Only the vendors I choose"
+msgstr ""
+
+#: inc.php:610
+msgid "Open in New Tab"
+msgstr ""
+
+#: inc.php:360
+msgid "Open the settings"
+msgstr ""
+
+#: inc.php:656
+msgid "Option 1 - Add to HTML Head"
+msgstr ""
+
+#: inc.php:657
+msgid "Option 2 - Add to Specific Page"
+msgstr ""
+
+#: pages/projectSettingsPage.php:143
+msgid "Oregon"
+msgstr ""
+
+#: inc.php:683
+msgid "Organized by categories"
+msgstr ""
+
+#: inc.php:298 inc.php:479
+msgid "Other"
+msgstr ""
+
+#: inc.php:369 pages/projectSettingsPage.php:53
+msgid "Other countries"
+msgstr ""
+
+#: pages/projectSettingsPage.php:53
+msgid "Other Regions"
+msgstr ""
+
+#: inc.php:471
+msgid "Other storage"
+msgstr ""
+
+#: inc.php:195
+msgid "Others"
+msgstr ""
+
+#: inc.php:595
+msgid ""
+"Our scans no longer find these cookies. Delete them here, or they are "
+"deleted automatically after [AutoDays] days."
+msgstr ""
+
+#: inc.php:314
+msgid "Page [page] of [total]"
+msgstr ""
+
+#: inc.php:608
+msgid "Page Preview"
+msgstr ""
+
+#: inc.php:343 pages/consentLogsPage.php:56
+msgid "Page Views"
+msgstr ""
+
+#: inc.php:139
+msgid "Pageviews with consent"
+msgstr ""
+
+#: inc.php:138
+msgid "Pageviews with no preference"
+msgstr ""
+
+#: inc.php:140
+msgid "Pageviews without consent"
+msgstr ""
+
+#: inc.php:425 inc.php:508
+msgid "Partial"
+msgstr ""
+
+#: inc.php:146 inc.php:353
+msgid "Partially accepted"
+msgstr ""
+
+#: inc.php:336
+msgid "Partially Accepted"
+msgstr ""
+
+#: inc.php:671
+msgid ""
+"Paste the script tag into your Cookie Declaration HTML where you want the "
+"tables to appear:"
+msgstr ""
+
+#: inc.php:653
+msgid ""
+"Paste this script tag into your cookie policy page, exactly where the "
+"cookie tables should appear. The tables are rendered at that position. Your "
+"main consent script stays in the head as usual."
+msgstr ""
+
+#: inc.php:488
+msgid "Path"
+msgstr ""
+
+#: inc/initPages.php:70
+msgid "Payment"
+msgstr ""
+
+#: inc.php:338
+msgid "Pending"
+msgstr ""
+
+#: pages/projectSettingsPage.php:364
+msgid ""
+"Per region, the consent popup asks the visitor about the tracker "
+"categories: <b>Essential</b>, <b>Analytics</b>, <b>Marketing</b>, "
+"<b>Personalization</b>, <b>Security</b>. Essential is always on. Google & "
+"Microsoft Consent Mode takes its signals from these answers."
+msgstr ""
+
+#: inc.php:152
+msgid "Period"
+msgstr ""
+
+#: inc.php:122
+msgid "Personal Account"
+msgstr ""
+
+#: inc.php:191 inc.php:475
+msgid "Personalization"
+msgstr ""
+
+#: inc.php:522
+msgid "Personalization and preference cookies"
+msgstr ""
+
+#: pages/documentsPage.php:36
+msgid "Phone"
+msgstr ""
+
+#: inc.php:168
+msgid "Plan Features"
+msgstr ""
+
+#: inc.php:516
+msgid ""
+"Please add our cookie scanner IP addresses to the whitelist on your "
+"firewall to allow scanning."
+msgstr ""
+
+#: inc.php:534
+msgid ""
+"Please add these IP addresses to your firewall whitelist to allow our "
+"cookie scanner to access your website:"
+msgstr ""
+
+#: inc.php:108
+msgid "Please enter a valid email address"
+msgstr ""
+
+#: inc.php:110
+msgid "Please enter a valid phone number"
+msgstr ""
+
+#: inc.php:109
+msgid "Please enter a valid URL starting with http:// or https://"
+msgstr ""
+
+#: inc.php:184
+msgid "Please enter required information before subscribing."
+msgstr ""
+
+#: inc.php:107
+msgid "Please fix the following issues:"
+msgstr ""
+
+#: pages/deleteAccountPage.php:28
+msgid "Please write your email address to confirm."
+msgstr ""
+
+#: inc.php:211
+msgid "POPIA / KVKK + publisher-enabled global TCF"
+msgstr ""
+
+#: inc.php:126 pages/updateUserSettingsPage.php:83
+#: pages/updateUserSettingsPage.php:85 pages/userSettingsPage.php:48
+msgid "Post Code"
+msgstr ""
+
+#: inc.php:324
+msgid "Preferences screen"
+msgstr ""
+
+#: inc.php:554
+msgid "Preview"
+msgstr ""
+
+#: pages/projectSettingsPage.php:777
+msgid "Preview both designs with the Preview button before saving."
+msgstr ""
+
+#: inc.php:639
+msgid "Preview Declaration"
+msgstr ""
+
+#: inc.php:696
+msgid "Preview Limitations"
+msgstr ""
+
+#: inc.php:693
+msgid "Preview Note"
+msgstr ""
+
+#: inc.php:612
+msgid "Preview Unavailable"
+msgstr ""
+
+#: pages/consentLogsPage.php:71
+msgid "Previous"
+msgstr ""
+
+#: pages/documentsPage.php:40
+msgid "Pricing URL"
+msgstr ""
+
+#: pages/documentsPage.php:117
+msgid "Print / Save as PDF"
+msgstr ""
+
+#: pages/cookieManagerPage.php:20
+msgid ""
+"Privacy laws such as the GDPR and the ePrivacy rules in the EU and the UK, "
+"Brazil's LGPD, Türkiye's KVKK and US state privacy laws require websites to "
+"tell visitors which trackers they use and why, and in many regions to use "
+"trackers that are not essential only after consent."
+msgstr ""
+
+#: inc.php:264
+msgid "privacy policy"
+msgstr ""
+
+#: pages/documentsPage.php:19
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc.php:684
+msgid "Privacy policy links"
+msgstr ""
+
+#: pages/projectSettingsPage.php:183 pages/projectSettingsPage.php:206
+msgid "Privacy Policy URL"
+msgstr ""
+
+#: pages/consentLogsPage.php:57 pages/projectSettingsPage.php:1295
+msgid "Privacy requests"
+msgstr ""
+
+#: pages/projectSettingsPage.php:932
+msgid "Privacy Trigger"
+msgstr ""
+
+#: pages/projectSettingsPage.php:956
+msgid "Privacy Trigger Customization (Optional)"
+msgstr ""
+
+#: inc.php:567 pages/documentsPage.php:38
+msgid "Privacy URL"
+msgstr ""
+
+#: inc.php:682
+msgid "Professional styling"
+msgstr ""
+
+#: inc.php:646
+msgid "Project not found for selected domain"
+msgstr ""
+
+#: inc.php:601
+msgid "Properties"
+msgstr ""
+
+#: inc.php:260 inc.php:492
+msgid "Provider"
+msgstr ""
+
+#: inc.php:454
+msgid "Publication could not be verified. Refresh to check again."
+msgstr ""
+
+#: inc.php:447
+msgid "Publication pending"
+msgstr ""
+
+#: inc.php:473
+msgid "Publication verified"
+msgstr ""
+
+#: inc.php:213
+msgid "Publisher-enabled global TCF"
+msgstr ""
+
+#: inc.php:261
+msgid "Purpose"
+msgstr ""
+
+#: inc.php:59
+msgid "Purpose name"
+msgstr ""
+
+#: pages/projectSettingsPage.php:467
+msgid "Purpose restrictions"
+msgstr ""
+
+#: inc.php:220 pages/projectSettingsPage.php:41
+msgid "Quebec"
+msgstr ""
+
+#: pages/projectSettingsPage.php:41
+msgid "Quebec (Law 25)"
+msgstr ""
+
+#: inc.php:219
+msgid "Quebec — TCF + GPP TCF-CA"
+msgstr ""
+
+#: pages/projectSettingsPage.php:811
+msgid "Re-hide embeds and trackers when a visitor withdraws consent"
+msgstr ""
+
+#: inc.php:637
+msgid "Ready to link from your privacy policy"
+msgstr ""
+
+#: inc.php:694
+msgid "Ready to Use"
+msgstr ""
+
+#: inc.php:79
+msgid "Receipt ID"
+msgstr ""
+
+#: pages/projectSettingsPage.php:565
+msgid "recommended"
+msgstr ""
+
+#: pages/projectSettingsPage.php:203
+msgid ""
+"Recommended. In the EU/EEA and the UK, the cookie rules (ePrivacy Directive "
+"Art. 5(3), PECR) require clear and comprehensive information about the "
+"cookies and similar technologies you use. Put the Cookie Declaration Script "
+"from Cookie Manager on this page: it lists them and keeps the list up to "
+"date. The consent banner links to this page."
+msgstr ""
+
+#: inc.php:286
+msgid "Record erased."
+msgstr ""
+
+#: inc.php:78
+msgid "Recorded at"
+msgstr ""
+
+#: inc.php:456
+msgid "Records"
+msgstr ""
+
+#: inc.php:88
+msgid ""
+"Records capture the choices when a form submission starts. Your site "
+"handles delivery to the form provider."
+msgstr ""
+
+#: inc.php:75 inc.php:188 pages/consentLogsPage.php:18
+#: pages/cookieManagerPage.php:50
+msgid "Refresh"
+msgstr ""
+
+#: inc.php:505
+msgid "Refresh scans"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1128
+msgid "Region"
+msgstr ""
+
+#: pages/projectSettingsPage.php:663
+msgid ""
+"Regions selected for IAB TCF or Browser Storage consent are shaded blue."
+msgstr ""
+
+#: inc.php:145 inc.php:354
+msgid "Rejected"
+msgstr ""
+
+#: inc.php:424
+msgid "Rejects"
+msgstr ""
+
+#: pages/projectSettingsPage.php:557 pages/projectSettingsPage.php:564
+msgid "Relaxed mode: ads before consent"
+msgstr ""
+
+#: inc.php:98
+msgid "Reload settings"
+msgstr ""
+
+#: inc.php:162
+msgid "Remaining time: [dayCount] day"
+msgstr ""
+
+#: inc.php:163
+msgid "Remaining time: [dayCount] days"
+msgstr ""
+
+#: inc.php:160
+msgid "Remaining time: [monthCount] month"
+msgstr ""
+
+#: inc.php:161
+msgid "Remaining time: [monthCount] months"
+msgstr ""
+
+#: inc.php:63
+msgid "Remove"
+msgstr ""
+
+#: pages/projectSettingsPage.php:227
+msgid "Remove website"
+msgstr ""
+
+#: inc.php:597
+msgid "Removed cookies"
+msgstr ""
+
+#: inc.php:598
+msgid "Removed on [Date]. Not seen on your site since [Seen]."
+msgstr ""
+
+#: inc.php:437
+msgid "Replace existing cookies that have the same name"
+msgstr ""
+
+#: pages/projectSettingsPage.php:476
+msgid "Require consent"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:17
+msgid "Required"
+msgstr ""
+
+#: inc.php:61
+msgid "Required before submission"
+msgstr ""
+
+#: pages/projectSettingsPage.php:107
+msgid "required for Google ads"
+msgstr ""
+
+#: pages/projectSettingsPage.php:207
+msgid ""
+"Required. Privacy laws oblige you to tell visitors how you use their data "
+"when you collect it, and the consent banner links to this page to do so: in "
+"the EU/EEA and the UK (GDPR Art. 13), Switzerland (FADP Art. 19), "
+"California (the CCPA notice at collection must link to your privacy policy; "
+"CalOPPA requires a posted policy), Quebec (Law 25), Brazil (LGPD Art. 9) "
+"and Türkiye (KVKK Art. 10). Most other US state privacy laws require a "
+"privacy notice too."
+msgstr ""
+
+#: inc.php:212
+msgid "Rest of World"
+msgstr ""
+
+#: pages/projectSettingsPage.php:53
+msgid "Rest of world"
+msgstr ""
+
+#: pages/projectSettingsPage.php:323
+msgid ""
+"Restricted Data Processing limits the use of personal data for advertising "
+"and analytics to comply with privacy regulations, such as CCPA. When "
+"enabled, personalized ads will be restricted, and only certain data will be "
+"used for measurement and analytics."
+msgstr ""
+
+#: inc.php:301
+msgid "Results"
+msgstr ""
+
+#: inc.php:263
+msgid "Retention"
+msgstr ""
+
+#: inc.php:199
+msgid "Retention Period"
+msgstr ""
+
+#: inc.php:133
+msgid "Returning visitors"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1033
+msgid "Right"
+msgstr ""
+
+#: pages/projectSettingsPage.php:767
+msgid "Right under the category list"
+msgstr ""
+
+#: inc.php:510
+msgid "Run two complete scans of the same page to compare their details."
+msgstr ""
+
+#: pages/projectSettingsPage.php:111
+msgid "Same as Canada until you change it"
+msgstr ""
+
+#: pages/projectSettingsPage.php:113
+msgid "Same as other countries until you change it"
+msgstr ""
+
+#: inc.php:65 inc.php:575 pages/projectSettingsPage.php:1266
+#: pages/subscriptionPage.php:74 pages/updateUserSettingsPage.php:111
+msgid "Save"
+msgstr ""
+
+#: pages/projectSettingsPage.php:395
+msgid "Save anyway"
+msgstr ""
+
+#: inc.php:96
+msgid "Save or cancel your changes before leaving this form."
+msgstr ""
+
+#: inc.php:452
+msgid "Saved changes are awaiting declaration generation."
+msgstr ""
+
+#: inc.php:457
+msgid "Saved inventory"
+msgstr ""
+
+#: inc.php:485
+msgid "Scan comparison is currently unavailable. Please try again."
+msgstr ""
+
+#: inc.php:553
+msgid "Scan History"
+msgstr ""
+
+#: inc.php:549
+msgid "Scan Status"
+msgstr ""
+
+#: inc.php:514
+msgid ""
+"Scan your website to automatically detect cookies and update your cookie "
+"list. Our advanced scanner analyzes your web pages and identifies the "
+"cookies being used, including tracking pixels, analytics cookies, and "
+"third-party integrations."
+msgstr ""
+
+#: inc.php:609
+msgid "Scanned URL"
+msgstr ""
+
+#: inc.php:524
+msgid "Scanner Actions"
+msgstr ""
+
+#: inc.php:638
+msgid "Script Actions"
+msgstr ""
+
+#: inc.php:659
+msgid "Script copied to clipboard!"
+msgstr ""
+
+#: inc.php:632
+msgid "Script Features:"
+msgstr ""
+
+#: inc.php:649
+msgid "Script Tag for Your Website"
+msgstr ""
+
+#: inc.php:569
+msgid "Script URL"
+msgstr ""
+
+#: pages/projectSettingsPage.php:524
+msgid "Search by name or ID"
+msgstr ""
+
+#: inc.php:194 inc.php:478
+msgid "Security"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1122
+msgid ""
+"See how the consent message appears to a visitor from a specific region, "
+"based on the settings in the other tabs. This is a preview only and changes "
+"nothing."
+msgstr ""
+
+#: inc.php:157 pages/updateUserSettingsPage.php:92
+msgid "Select"
+msgstr ""
+
+#: pages/cookieManagerPage.php:65
+msgid "Select a domain above to manage cookies"
+msgstr ""
+
+#: inc.php:436
+msgid ""
+"Select a JSON file previously exported from FlexyConsent. Each cookie needs "
+"at least a name; entries without one are skipped."
+msgstr ""
+
+#: inc.php:202
+msgid "Select a region..."
+msgstr ""
+
+#: pages/projectSettingsPage.php:368 pages/projectSettingsPage.php:427
+msgid "Select all"
+msgstr ""
+
+#: inc.php:585
+msgid "Select all cookies shown"
+msgstr ""
+
+#: pages/projectSettingsPage.php:529
+msgid "Select all shown"
+msgstr ""
+
+#: inc.php:586
+msgid "Select cookie [Name]"
+msgstr ""
+
+#: pages/documentsPage.php:75
+msgid "Select Document Type"
+msgstr ""
+
+#: pages/cookieManagerPage.php:30 pages/cookieManagerPage.php:31
+#: pages/cookieScannerPage.php:27 pages/cookieScannerPage.php:28
+#: pages/documentsPage.php:58
+msgid "Select Domain"
+msgstr ""
+
+#: inc.php:428
+msgid "Select how this cookie or tracker stores data."
+msgstr ""
+
+#: pages/cookieManagerPage.php:36 pages/cookieManagerPage.php:38
+#: pages/documentsPage.php:64
+msgid "Select Language"
+msgstr ""
+
+#: inc.php:58
+msgid "Select the form element, for example #newsletter-form or form.contact."
+msgstr ""
+
+#: inc.php:561
+msgid "Select Type"
+msgstr ""
+
+#: inc.php:587
+msgid "Selected: [Count]"
+msgstr ""
+
+#: pages/projectSettingsPage.php:330
+msgid "Send"
+msgstr ""
+
+#: pages/projectSettingsPage.php:277
+msgid "Send Consent Mode signals to Google and Microsoft"
+msgstr ""
+
+#: pages/projectSettingsPage.php:328
+msgid "Send Page View"
+msgstr ""
+
+#: pages/projectSettingsPage.php:638
+msgid "Sensitive data processing"
+msgstr ""
+
+#: pages/documentsPage.php:30
+msgid "Service Name"
+msgstr ""
+
+#: inc.php:431 inc.php:468
+msgid "Session Storage"
+msgstr ""
+
+#: inc.php:408
+msgid "Settings saved."
+msgstr ""
+
+#: inc.php:381
+msgid "Show"
+msgstr ""
+
+#: pages/projectSettingsPage.php:731
+msgid "Show \"Reject all\" on the first layer"
+msgstr ""
+
+#: pages/projectSettingsPage.php:841
+msgid "Show a placeholder for blocked embeds"
+msgstr ""
+
+#: inc.php:347
+msgid "Show chart"
+msgstr ""
+
+#: pages/projectSettingsPage.php:527
+msgid "Show selected only"
+msgstr ""
+
+#: inc.php:346
+msgid "Show table"
+msgstr ""
+
+#: pages/projectSettingsPage.php:948
+msgid "Show the privacy button only near the bottom of the page"
+msgstr ""
+
+#: pages/projectSettingsPage.php:875
+msgid ""
+"Show two versions of your banner text to different visitors and see which "
+"one helps more people make a choice. Only the heading and description can "
+"be tested — button labels and the Reject All button are fixed, because "
+"changing those to influence consent is not permitted."
+msgstr ""
+
+#: pages/projectSettingsPage.php:824
+msgid "Show visitor display preferences"
+msgstr ""
+
+#: inc.php:95
+msgid "Showing {count} records"
+msgstr ""
+
+#: inc.php:663
+msgid "Shows cookie purposes, retention periods, and providers"
+msgstr ""
+
+#: inc.php:652
+msgid "Simple Integration"
+msgstr ""
+
+#: pages/projectSettingsPage.php:642
+msgid "Simplified"
+msgstr ""
+
+#: pages/projectSettingsPage.php:619
+msgid "Simplified (combine the three purposes)"
+msgstr ""
+
+#: inc.php:231
+msgid "Site data consent"
+msgstr ""
+
+#: inc.php:221
+msgid "Site data consent only — "
+msgstr ""
+
+#: pages/projectSettingsPage.php:1015
+msgid "Soft Pastel"
+msgstr ""
+
+#: inc.php:322 pages/consentLogsPage.php:54
+msgid "Source"
+msgstr ""
+
+#: inc.php:489
+msgid "Sources"
+msgstr ""
+
+#: pages/projectSettingsPage.php:44
+msgid "South Africa"
+msgstr ""
+
+#: pages/projectSettingsPage.php:44
+msgid "South Africa (POPIA)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:49
+msgid "South Korea"
+msgstr ""
+
+#: pages/projectSettingsPage.php:49
+msgid "South Korea (PIPA)"
+msgstr ""
+
+#: inc.php:525
+msgid "Start New Scan"
+msgstr ""
+
+#: inc.php:548
+msgid "Start Scan"
+msgstr ""
+
+#: inc.php:552
+msgid "Start your first scan by entering a URL above"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1137
+msgid "State"
+msgstr ""
+
+#: inc.php:556 pages/projectSettingsPage.php:1180
+msgid "Status"
+msgstr ""
+
+#: inc.php:668
+msgid "Step 1: Copy the Script Tag"
+msgstr ""
+
+#: inc.php:670
+msgid "Step 2: Add to Your Website's HTML"
+msgstr ""
+
+#: inc.php:672
+msgid "Step 3: Link from Your Privacy Policy"
+msgstr ""
+
+#: inc.php:674
+msgid "Step 4: Automatic Updates"
+msgstr ""
+
+#: inc.php:310
+msgid "Still collecting — no conclusion yet."
+msgstr ""
+
+#: inc.php:427
+msgid "Storage Type"
+msgstr ""
+
+#: inc.php:465
+msgid "Storage type"
+msgstr ""
+
+#: inc.php:178
+msgid "Subscribe"
+msgstr ""
+
+#: inc.php:179
+msgid "Subscribed"
+msgstr ""
+
+#: inc.php:149 inc/initPages.php:68 pages/dashboardPage.php:69
+msgid "Subscription"
+msgstr ""
+
+#: inc.php:159
+msgid "Subscription period"
+msgstr ""
+
+#: pages/subscriptionPage.php:69
+msgid "Subscriptions"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1010
+msgid "Sunset"
+msgstr ""
+
+#: inc.php:365
+msgid "Supports Consent Mode"
+msgstr ""
+
+#: inc.php:412
+msgid "Switch statistics back on"
+msgstr ""
+
+#: pages/projectSettingsPage.php:47
+msgid "Switzerland"
+msgstr ""
+
+#: pages/projectSettingsPage.php:47
+msgid "Switzerland (FADP)"
+msgstr ""
+
+#: inc.php:446
+msgid "Synchronized"
+msgstr ""
+
+#: inc.php:461
+msgid "System"
+msgstr ""
+
+#: pages/projectSettingsPage.php:627
+msgid "Targeted advertising"
+msgstr ""
+
+#: inc.php:223
+msgid "TCF EU v2"
+msgstr ""
+
+#: inc.php:229
+msgid "TCF EU v2 + GPP TCF-CA (Section 5)"
+msgstr ""
+
+#: inc.php:225
+msgid "TCF EU v2 + GPP US sections"
+msgstr ""
+
+#: inc.php:568
+msgid "Technical Details"
+msgstr ""
+
+#: pages/projectSettingsPage.php:149
+msgid "Tennessee"
+msgstr ""
+
+#: pages/documentsPage.php:20
+msgid "Terms of Use"
+msgstr ""
+
+#: pages/documentsPage.php:39
+msgid "Terms of Use URL"
+msgstr ""
+
+#: pages/projectSettingsPage.php:900
+msgid "Test is running"
+msgstr ""
+
+#: pages/projectSettingsPage.php:874
+msgid "Test your banner wording"
+msgstr ""
+
+#: pages/projectSettingsPage.php:142
+msgid "Texas"
+msgstr ""
+
+#: pages/projectSettingsPage.php:50
+msgid "Thailand"
+msgstr ""
+
+#: pages/projectSettingsPage.php:50
+msgid "Thailand (PDPA)"
+msgstr ""
+
+#: inc.php:274
+msgid ""
+"That does not look like a visitor key. It is 64 characters, letters and "
+"digits."
+msgstr ""
+
+#: includes/class-fc-api.php:692
+msgid "That endpoint is not available."
+msgstr ""
+
+#: inc.php:439
+msgid "That file is not valid JSON."
+msgstr ""
+
+#: inc.php:377
+msgid ""
+"The \"Enable Consent Management\" option at the top of this page is off, so "
+"no Consent Mode signal is sent."
+msgstr ""
+
+#: pages/projectSettingsPage.php:413
+msgid ""
+"The consent message containing IAB TCF vendors and purposes will be shown "
+"to visitors from the selected regions.<br>Recommended if your website "
+"displays ads."
+msgstr ""
+
+#: inc.php:453
+msgid "The declaration is awaiting publication verification."
+msgstr ""
+
+#: pages/cookieManagerPage.php:88
+msgid ""
+"The Document Generator writes a complete cookie policy, privacy policy, "
+"terms of use or data processing agreement with your company details."
+msgstr ""
+
+#: pages/projectSettingsPage.php:686
+msgid ""
+"The industry-standard framework ad networks use to record visitor consent "
+"for advertising purposes and vendors."
+msgstr ""
+
+#: inc.php:289
+msgid ""
+"The key is stored in the visitor’s browser, which we cannot clear. If they "
+"visit again a new record begins; the erased one stays unlinked."
+msgstr ""
+
+#: pages/consentLogsPage.php:27
+msgid ""
+"The most recent consent decisions on your websites: one row per visitor per "
+"day, showing their last decision that day."
+msgstr ""
+
+#: pages/projectSettingsPage.php:771
+msgid ""
+"The new design does not use this. It still applies to visitors who get the "
+"classic popup."
+msgstr ""
+
+#: pages/projectSettingsPage.php:784
+msgid ""
+"The new design is built off-screen and shown in one step. Every visitor who "
+"gets your consent popup sees it, whether the popup shows cookie categories, "
+"a US privacy section, the IAB TCF (Europe's framework) or IAB TCF Canada. "
+"If it cannot load in time, the visitor gets the classic popup. You can "
+"switch back at any time."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1039
+msgid ""
+"The new design shows the popup at the bottom centre for any bottom "
+"position, and in the centre for every other position."
+msgstr ""
+
+#: inc.php:697
+msgid ""
+"The preview cannot be displayed due to browser security restrictions, but "
+"your script is ready and will work perfectly on your website."
+msgstr ""
+
+#: inc.php:451
+msgid "The saved inventory matches the verified published declaration."
+msgstr ""
+
+#: inc.php:675
+msgid ""
+"The script automatically updates when you modify your cookie configuration "
+"in this manager. No need to manually update your website - it stays current "
+"automatically!"
+msgstr ""
+
+#: inc.php:616
+msgid ""
+"The script will work perfectly when implemented on your website. This "
+"preview limitation doesn't affect the actual functionality."
+msgstr ""
+
+#: inc.php:591
+msgid "The selected cookies could not be deleted. Nothing was changed."
+msgstr ""
+
+#: inc.php:481
+msgid ""
+"The selected scan details are no longer available. Refresh the scan list."
+msgstr ""
+
+#: inc.php:397
+msgid ""
+"The vendor lists could not be loaded. Your saved selection is kept. Please "
+"try again later."
+msgstr ""
+
+#: inc.php:625
+msgid "The visitor's language (from your page and their browser)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:341
+msgid ""
+"The wait for update setting defines how long Google Consent Mode should "
+"wait (in milliseconds) before updating the consent state. It helps ensure "
+"that consent choices are processed before tracking begins."
+msgstr ""
+
+#: inc.php:443
+msgid "There are no cookies to export."
+msgstr ""
+
+#: pages/documentsPage.php:120
+msgid ""
+"There is no template in the language you chose yet, so this document is in "
+"English."
+msgstr ""
+
+#: pages/projectSettingsPage.php:860
+msgid ""
+"These fields are the default for all languages. Language-specific wording "
+"below takes priority."
+msgstr ""
+
+#: inc.php:361
+msgid ""
+"These partners follow IAB TCF choices, but IAB TCF is off for visitors in: "
+"[regions]. There they are blocked after a visitor rejects, so no "
+"non-personalised ads can be shown. Turn on IAB TCF for these regions."
+msgstr ""
+
+#: inc.php:257
+msgid "These run only after you agree."
+msgstr ""
+
+#: inc.php:258
+msgid "These run without asking, because the site cannot work without them."
+msgstr ""
+
+#: inc.php:484
+msgid "These scans contain different detail formats and cannot be compared."
+msgstr ""
+
+#: inc.php:363
+msgid ""
+"These services cannot receive your visitors' choices, so they stay blocked "
+"after a visitor rejects."
+msgstr ""
+
+#: inc.php:97
+msgid "These settings changed in another window. Reload before saving again."
+msgstr ""
+
+#: inc.php:362
+msgid ""
+"These tags on your site support Consent Mode, but Consent Mode v2 is off, "
+"so they are blocked until a visitor accepts. Turn on Consent Mode v2 so "
+"they can run without cookies until then."
+msgstr ""
+
+#: inc.php:523
+msgid "Third-party integrations and plugins"
+msgstr ""
+
+#: pages/deleteAccountPage.php:26
+msgid "This action cannot be reversed."
+msgstr ""
+
+#: inc.php:23
+msgid ""
+"This email address already belongs to a FlexyConsent account. To use that "
+"account for this website, sign in to the FlexyConsent panel with it and add "
+"this website there, or enter a different email address."
+msgstr ""
+
+#: inc.php:699
+msgid ""
+"This is a browser security feature and doesn't affect the actual "
+"functionality."
+msgstr ""
+
+#: inc.php:695
+msgid ""
+"This is exactly what your website visitors will see when they visit your "
+"cookie declaration page. The script automatically organizes your cookies by "
+"category (Essential, Analytics, Marketing, etc.) and displays each cookie's "
+"category, purpose and duration."
+msgstr ""
+
+#: inc.php:243
+msgid "This Month"
+msgstr ""
+
+#: pages/cookieManagerPage.php:19
+msgid ""
+"This page lists the cookies and similar technologies found on your website "
+"— local and session storage, IndexedDB, tracking pixels and network "
+"requests — with each one's category, provider, purpose and retention period."
+msgstr ""
+
+#: inc.php:691
+msgid ""
+"This preview shows exactly how the cookie declaration will appear on your "
+"website when visitors access it. The tables below contain your current "
+"cookie configuration and will update automatically when you modify your "
+"cookies in this manager."
+msgstr ""
+
+#: inc.php:686
+msgid ""
+"This script generates tables based on your current cookie configuration."
+msgstr ""
+
+#: inc.php:658
+msgid ""
+"This script is hosted securely and will automatically display your current "
+"cookie configuration. It updates automatically when you modify cookies in "
+"this manager."
+msgstr ""
+
+#: includes/class-fc-api.php:455 includes/class-fc-rest.php:100
+msgid "This site is not connected to FlexyConsent yet."
+msgstr ""
+
+#: pages/projectSettingsPage.php:591
+msgid "This website has signed the IAB Multi-State Privacy Agreement (MSPA)"
+msgstr ""
+
+#: inc.php:241
+msgid "This Week"
+msgstr ""
+
+#: inc.php:246
+msgid "This Year"
+msgstr ""
+
+#: inc.php:542
+msgid "Tip:"
+msgstr ""
+
+#: inc.php:239
+msgid "Today"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1030
+msgid "Top"
+msgstr ""
+
+#: inc.php:460
+msgid "Total"
+msgstr ""
+
+#: inc.php:141
+msgid "Total pageviews"
+msgstr ""
+
+#: inc.php:137
+msgid "Total visitors"
+msgstr ""
+
+#: pages/projectSettingsPage.php:360 pages/projectSettingsPage.php:705
+msgid "Tracker categories (cookie consent)"
+msgstr ""
+
+#: inc.php:386
+msgid ""
+"Tracker categories are off in [regions], so Consent Mode has no visitor "
+"choice to send to Google and Microsoft there. Turn them on below, then Save."
+msgstr ""
+
+#: inc.php:382
+msgid ""
+"Tracker categories were switched on for [regions], so visitors there are "
+"asked. Save to keep the change."
+msgstr ""
+
+#: inc.php:432
+msgid "Tracking Pixel"
+msgstr ""
+
+#: pages/projectSettingsPage.php:592
+msgid ""
+"Turn this on only if your company has signed the IAB MSPA. On: the US "
+"privacy signals tell your ad partners that each transaction is covered by "
+"the MSPA (Opt-Out Option Mode). Off: they say it is not covered."
+msgstr ""
+
+#: inc.php:417
+msgid ""
+"Turn this on? None of your websites is accepted, so the banner will stop "
+"showing everywhere."
+msgstr ""
+
+#: inc.php:416
+msgid ""
+"Turn this on? The banner will stop showing on these websites, which are not "
+"accepted: [websites]"
+msgstr ""
+
+#: pages/projectSettingsPage.php:284
+msgid "Turn tracker categories on for these regions"
+msgstr ""
+
+#: pages/projectSettingsPage.php:679
+msgid ""
+"Turn whole feature groups on or off. Disabling a group hides its controls "
+"and, on Apply, clears that group for every region."
+msgstr ""
+
+#: pages/projectSettingsPage.php:706
+msgid ""
+"Turns the tracker categories (Essential, Analytics, Marketing, "
+"Personalization, Security) on or off in every region. Google & Microsoft "
+"Consent Mode has its own switch at the top of this tab and takes its "
+"signals from these answers."
+msgstr ""
+
+#: inc.php:198 inc.php:262
+msgid "Type"
+msgstr ""
+
+#: inc.php:562
+msgid "Type is required"
+msgstr ""
+
+#: inc.php:527
+msgid "Typical scan time: 1-3 hours."
+msgstr ""
+
+#: pages/projectSettingsPage.php:42
+msgid "Türkiye"
+msgstr ""
+
+#: pages/projectSettingsPage.php:42
+msgid "Türkiye (KVKK)"
+msgstr ""
+
+#: inc.php:70 inc.php:112 inc.php:237
+msgid "Unable to complete the request. Please try again."
+msgstr ""
+
+#: inc.php:613
+msgid "Unable to load the script in preview mode due to CORS restrictions."
+msgstr ""
+
+#: inc.php:502
+msgid "Unchanged"
+msgstr ""
+
+#: pages/projectSettingsPage.php:460
+msgid ""
+"Understand audiences through statistics or combinations of data from "
+"different sources"
+msgstr ""
+
+#: inc.php:217 pages/projectSettingsPage.php:52
+msgid "United States"
+msgstr ""
+
+#: inc.php:215
+msgid "United States (GPP opt-outs)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:136
+msgid "United States (National)"
+msgstr ""
+
+#: inc.php:214
+msgid "United States (TCF + GPP)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:52
+msgid "United States (US National + 16 state laws)"
+msgstr ""
+
+#: pages/projectSettingsPage.php:580
+msgid "United States Section Preferences"
+msgstr ""
+
+#: inc.php:299
+msgid "Unknown"
+msgstr ""
+
+#: inc.php:175
+msgid ""
+"Unlimited Pageviews/Month<br>Geo-Targeting<br>58 Languages "
+"Supported<br>E-mail & Chat Support<br>TCF 2.4 Support<br>Cookie "
+"Scanner<br>Auto Blocker<br>Google Consent Mode V2<br>API support"
+msgstr ""
+
+#: inc/initPages.php:56
+msgid "Update Email"
+msgstr ""
+
+#: pages/userSettingsPage.php:59
+msgid "Update user info"
+msgstr ""
+
+#: inc/initPages.php:54
+msgid "Update User Settings"
+msgstr ""
+
+#: inc.php:666
+msgid "Updates automatically as you modify your cookie configuration"
+msgstr ""
+
+#: inc.php:555
+msgid "URL"
+msgstr ""
+
+#: pages/projectSettingsPage.php:696
+msgid ""
+"US National and 16 state privacy laws (including CCPA, CPA, VCDPA, UCPA and "
+"CTDPA) surfaced as opt-out controls through the IAB Global Privacy Platform."
+msgstr ""
+
+#: inc.php:392
+msgid ""
+"US visitors: the privacy button is off (General tab), and the US opt-out "
+"choices open only from that button or a link on your page, so without such "
+"a link visitors cannot opt out of the sale or sharing of their personal "
+"information, as US privacy laws require. We cannot check your pages for "
+"that link: make sure your site has one, e.g. a \"Your Privacy Choices\" "
+"link with the class btn-fc-adjust-pref or one that calls "
+"__fcapi('showPreferences')."
+msgstr ""
+
+#: pages/projectSettingsPage.php:453
+msgid "Use limited data to select advertising"
+msgstr ""
+
+#: pages/projectSettingsPage.php:462
+msgid "Use limited data to select content"
+msgstr ""
+
+#: pages/projectSettingsPage.php:455
+msgid "Use profiles to select personalised advertising"
+msgstr ""
+
+#: pages/projectSettingsPage.php:457
+msgid "Use profiles to select personalised content"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1075
+msgid "Use system font family"
+msgstr ""
+
+#: pages/updateUserSettingsPage.php:26
+msgid "User Info"
+msgstr ""
+
+#: pages/userSettingsPage.php:24
+msgid "User Information"
+msgstr ""
+
+#: inc/initPages.php:52 pages/dashboardPage.php:67
+msgid "User Settings"
+msgstr ""
+
+#: inc.php:687
+msgid "User-Friendly"
+msgstr ""
+
+#: pages/projectSettingsPage.php:422
+msgid ""
+"Using Google AdSense or Ad Manager? With IAB TCF on for the EU / EEA, the "
+"UK and Switzerland, FlexyConsent (a Google-certified CMP) passes the "
+"visitor's choice to Google, so Google's own fallback consent message is not "
+"needed. In Google's “Privacy & messaging”, under “European regulations” > "
+"Settings, turn off “Allow Google to maximize message coverage”. Otherwise "
+"visitors can see two consent messages wherever Google's ad tag loads before "
+"FlexyConsent."
+msgstr ""
+
+#: pages/projectSettingsPage.php:140
+msgid "Utah"
+msgstr ""
+
+#: inc.php:127 pages/updateUserSettingsPage.php:97
+#: pages/updateUserSettingsPage.php:99 pages/userSettingsPage.php:49
+msgid "VAT Number"
+msgstr ""
+
+#: inc.php:566
+msgid "Vendor"
+msgstr ""
+
+#: inc.php:604
+msgid "Vendor Information"
+msgstr ""
+
+#: pages/projectSettingsPage.php:530
+msgctxt "vendor selection: untick every vendor of the open list"
+msgid "Clear all"
+msgstr ""
+
+#: pages/projectSettingsPage.php:500
+msgid "Vendors used on this website"
+msgstr ""
+
+#: inc.php:459
+msgid "Verified published declaration"
+msgstr ""
+
+#: inc.php:302
+msgid "Version"
+msgstr ""
+
+#: pages/projectSettingsPage.php:896
+msgid "Version A is your current banner text, shown to everyone else."
+msgstr ""
+
+#: pages/projectSettingsPage.php:894
+msgid "Version B text"
+msgstr ""
+
+#: inc.php:640
+msgid "View Information"
+msgstr ""
+
+#: inc.php:517
+msgid "View IP Addresses"
+msgstr ""
+
+#: inc.php:605
+msgid "View Policy"
+msgstr ""
+
+#: inc.php:85
+msgid "View receipt"
+msgstr ""
+
+#: inc.php:526
+msgid "View Status"
+msgstr ""
+
+#: pages/projectSettingsPage.php:138
+msgid "Virginia"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1299
+msgid "Visitor key"
+msgstr ""
+
+#: inc.php:81
+msgid "Visitor reference"
+msgstr ""
+
+#: pages/projectSettingsPage.php:331
+msgid "Visitor selection"
+msgstr ""
+
+#: inc.php:413
+msgid ""
+"Visitor statistics are on again. New page views are counted from now on."
+msgstr ""
+
+#: inc.php:296 inc.php:305
+msgid "Visitors"
+msgstr ""
+
+#: pages/projectSettingsPage.php:887
+msgid "Visitors seeing version B"
+msgstr ""
+
+#: pages/projectSettingsPage.php:941
+msgid ""
+"Visitors to whom IAB TCF applies always see the privacy button, so they can "
+"change their choice at any time: this setting is ignored for them."
+msgstr ""
+
+#: pages/projectSettingsPage.php:740
+msgid ""
+"Visitors who have not made a choice yet cannot close the consent popup: "
+"they accept, reject or save their choices. Closing the popup without a "
+"choice leaves the visitor without consent. Visitors who already chose can "
+"still close it when they open it again. Make sure nothing on your site "
+"covers the popup's Accept, Reject or Save buttons: while the × is hidden "
+"they are the visitor's only way out."
+msgstr ""
+
+#: inc.php:134
+msgid "Visits with consent"
+msgstr ""
+
+#: inc.php:136
+msgid "Visits with no preference"
+msgstr ""
+
+#: inc.php:135
+msgid "Visits without consent"
+msgstr ""
+
+#: pages/projectSettingsPage.php:338
+msgid "Wait for update"
+msgstr ""
+
+#: inc.php:269
+msgid "Waiting for the domain to load."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1017
+msgid "Warm Beige"
+msgstr ""
+
+#: pages/projectSettingsPage.php:1097
+msgid ""
+"Warning: This is an advanced feature designed for users familiar with CSS. "
+"If you are not experienced with CSS, please leave this field empty."
+msgstr ""
+
+#: pages/documentsPage.php:121
+msgid ""
+"We strongly recommend having the final version reviewed by a qualified "
+"legal professional to ensure compliance."
+msgstr ""
+
+#: inc.php:156
+msgid "Website"
+msgstr ""
+
+#: inc/initPages.php:50 pages/dashboardPage.php:66
+#: pages/projectSettingsPage.php:1177
+msgid "Website Settings"
+msgstr ""
+
+#: pages/documentsPage.php:37
+msgid "Website URL"
+msgstr ""
+
+#: pages/projectSettingsPage.php:172
+msgid "Websites"
+msgstr ""
+
+#: pages/startPage.php:28
+msgid "Welcome to FlexyConsent"
+msgstr ""
+
+#: inc.php:676
+msgid "What it covers"
+msgstr ""
+
+#: inc.php:518
+msgid "What Our Scanner Detects:"
+msgstr ""
+
+#: pages/projectSettingsPage.php:880
+msgid "What to test"
+msgstr ""
+
+#: pages/projectSettingsPage.php:812
+msgid ""
+"When a visitor withdraws consent, embeds they had allowed are hidden again "
+"and the cookies and browser storage your site declared for the trackers "
+"they now refuse are deleted. Automatic does this for visitors in the EU / "
+"EEA, the UK and Switzerland, where reading trackers after a withdrawal is "
+"not allowed."
+msgstr ""
+
+#: pages/projectSettingsPage.php:842
+msgid ""
+"When an embed such as a YouTube video or a map is blocked before consent, "
+"show a placeholder naming the provider with a one-click option to allow it, "
+"instead of leaving an empty space."
+msgstr ""
+
+#: pages/projectSettingsPage.php:748
+msgid ""
+"When enabled, cookie categories that have no declared vendors or cookies "
+"are hidden from the preferences modal."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1057
+msgid ""
+"When enabled, users can continue interacting with the page even while the "
+"consent message is displayed, instead of blocking the background until a "
+"choice is made. Leave it off if visitors should make a choice before using "
+"the page."
+msgstr ""
+
+#: inc.php:618
+msgid ""
+"When implemented on your website, this script will automatically display "
+"your cookie declaration tables."
+msgstr ""
+
+#: pages/projectSettingsPage.php:756
+msgid ""
+"When off, the consent popup shows the cookie categories only: visitors "
+"accept or refuse a whole category, and the trackers are not listed one by "
+"one. The details of each cookie can then be shown on a page of your own "
+"site with the Cookie Declaration Script."
+msgstr ""
+
+#: pages/projectSettingsPage.php:732
+msgid ""
+"When off, visitors only see \"Accept all\" and \"Preferences\" on the "
+"initial consent banner. They can still reject everything from the "
+"preferences screen. In regions whose law requires it (such as the EU/EEA, "
+"UK, Switzerland, Turkey, Canada and Brazil), \"Reject all\" is always shown "
+"and this setting is ignored."
+msgstr ""
+
+#: pages/projectSettingsPage.php:949
+msgid ""
+"When on, the privacy button stays hidden while visitors read and appears as "
+"they scroll to the bottom of the page. On a page that does not scroll, it "
+"is shown as usual."
+msgstr ""
+
+#: pages/projectSettingsPage.php:274
+msgid ""
+"When on, the visitor's answer reaches Google tags (Analytics, Ads, "
+"Floodlight, Tag Manager) and Microsoft UET as Consent Mode signals: "
+"analytics_storage, ad_storage, ad_user_data and ad_personalization. Until "
+"the visitor accepts, Google is told \"denied\" (relaxed mode lets ad "
+"storage through before a decision where it applies)."
+msgstr ""
+
+#: pages/projectSettingsPage.php:510
+msgid ""
+"When you add a vendor, visitors who already made a choice are asked again. "
+"When you remove one, it is removed from their choice on their next page "
+"view without asking them again."
+msgstr ""
+
+#: pages/projectSettingsPage.php:483
+msgid ""
+"When you make a restriction stricter, visitors who already made a choice "
+"are asked again. Loosening or removing a restriction does not ask them "
+"again."
+msgstr ""
+
+#: pages/projectSettingsPage.php:599
+msgid ""
+"While this is on, every state uses the US National choices for personal "
+"data, targeted ads and sensitive data, and saving US National updates all "
+"states."
+msgstr ""
+
+#: inc.php:660
+msgid "Why Do You Need This?"
+msgstr ""
+
+#: inc.php:80
+msgid "Wording version"
+msgstr ""
+
+#: pages/projectSettingsPage.php:870
+msgid ""
+"Wording you publish here is yours. Visitors read it before giving consent, "
+"so it needs to describe what your site actually does — that responsibility "
+"sits with you, not with us."
+msgstr ""
+
+#: pages/projectSettingsPage.php:661
+msgid "World Coverage Map"
+msgstr ""
+
+#: inc.php:240
+msgid "Yesterday"
+msgstr ""
+
+#: includes/class-fc-rest.php:78
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: inc.php:94
+msgid "You can add up to 10 purposes per form."
+msgstr ""
+
+#: inc.php:93
+msgid "You can configure up to 20 forms."
+msgstr ""
+
+#: pages/projectSettingsPage.php:961
+msgid ""
+"You can copy the code below and use it in the footer of your page (Optional)"
+msgstr ""
+
+#: inc.php:153
+msgid "You can only assign one website to one subscription!"
+msgstr ""
+
+#: inc.php:25
+msgid ""
+"You cannot close your account because you have a paid subscription and its "
+"current period will end on [endDate].<br>You can edit from [URL]"
+msgstr ""
+
+#: inc.php:27
+msgid ""
+"You cannot close your account because you have a project belonging to "
+"another service: [serviceNames].<br> You can edit from [URL]"
+msgstr ""
+
+#: inc.php:26
+msgid ""
+"You cannot close your account because you have another project: "
+"[projectNames].<br>You can edit from [URL]"
+msgstr ""
+
+#: inc.php:19
+msgid "You have a free subscription."
+msgstr ""
+
+#: inc.php:18
+msgid "You have a paid subscription and plan for next period."
+msgstr ""
+
+#: inc.php:411
+msgid ""
+"You have switched visitor statistics off. Page views, consent popup views "
+"and visitors are not counted; each consent choice is still recorded."
+msgstr ""
+
+#: pages/projectSettingsPage.php:1089
+msgid "You must use valid CSS units (px, rem, em, %, smaller, larger)."
+msgstr ""
+
+#: pages/projectSettingsPage.php:998
+msgid ""
+"You picked the new popup design. Where it treats a setting differently, a "
+"note says so; settings it does not use are greyed out and still apply to "
+"visitors who get the classic popup."
+msgstr ""
+
+#: inc.php:574
+msgid "You should enter the Script URL pattern as:"
+msgstr ""
+
+#: pages/projectSettingsPage.php:857
+msgid "Your banner wording"
+msgstr ""
+
+#: inc.php:405
+msgid ""
+"Your banner wording mentions rejecting ([Words]), but the \"Reject all\" "
+"button on the first layer is off. Visitors in the United States and in "
+"other countries whose law does not require it will not see that button: "
+"turn it on or change the wording."
+msgstr ""
+
+#: inc.php:404
+msgid ""
+"Your banner wording mentions the privacy button ([Words]), but \"Display "
+"privacy button\" is off. Visitors to whom IAB TCF does not apply will not "
+"see that button: turn it on or change the wording."
+msgstr ""
+
+#: inc.php:87
+msgid ""
+"Your consent wording is shown exactly as written. It is not translated "
+"automatically."
+msgstr ""
+
+#: inc.php:617
+msgid "Your cookie declaration script is ready to use."
+msgstr ""
+
+#: inc.php:401
+msgid ""
+"Your custom CSS targets the classic popup ([Selectors]). The new design has "
+"different markup, so these rules only style the classic popup, which "
+"visitors who do not get the new design still see."
+msgstr ""
+
+#: inc.php:128
+msgid "Your email address is wrong."
+msgstr ""
+
+#: inc.php:698
+msgid "Your Generated Script"
+msgstr ""
+
+#: pages/projectSettingsPage.php:859
+msgid ""
+"Your own wording is not translated. Whatever you type here is shown to "
+"every visitor exactly as written, whatever language they browse in. The "
+"rest of the banner stays translated."
+msgstr ""
+
+#: inc.php:614
+msgid "Your Script"
+msgstr ""
+
+#: inc.php:615
+msgid "Your Script Code:"
+msgstr ""
+
+#: inc.php:326
+msgid "Your site's own link or button"
+msgstr ""
+
+#: inc.php:164
+msgid "Your subscription will be cancelled at the end of the period."
+msgstr ""
+
+#: inc.php:165
+msgid "Your subscription will be renewed at the end of the period."
+msgstr ""
+
+#: inc.php:158
+msgid ""
+"Your website [domain] has reached the monthly page view limit on the "
+"[planName] plan. To ensure uninterrupted service and accurate consent "
+"tracking, we recommend upgrading your plan."
+msgstr ""
+
+#: inc.php:688
+msgid ""
+"Your website visitors will see a clean, organized tables showing exactly "
+"what cookies your site uses and why - building trust and meeting legal "
+"requirements."
+msgstr ""
